@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_gift_2026_tv_series",
+  "title": "Gift (2026 TV series)",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q138005911",
+    "imdb": "tt42498501",
+    "tmdb": 314647
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}
