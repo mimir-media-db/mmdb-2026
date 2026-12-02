@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_adolf_hitlers_war",
+  "title": "Adolf Hitler's War",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142103955",
+    "imdb": "tt20427960"
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}
