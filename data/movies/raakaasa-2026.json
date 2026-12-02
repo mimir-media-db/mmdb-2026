@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_raakaasa_2026",
+  "title": "Raakaasa",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q139554470",
+    "imdb": "tt36451817",
+    "tmdb": 1451078
+  },
+  "last_updated": "2026-12-02",
+  "release_date": "2026-01-01"
+}

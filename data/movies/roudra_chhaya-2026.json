@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_roudra_chhaya_2026",
+  "title": "Roudra Chhaya",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q109887841",
+    "imdb": "tt4769996",
+    "tmdb": 943603
+  },
+  "last_updated": "2026-12-02"
+}
