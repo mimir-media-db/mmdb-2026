@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_oneofakind_romance",
+  "title": "One-of-a-Kind Romance",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q140478064",
+    "imdb": "tt50776122"
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}
