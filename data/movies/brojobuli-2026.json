@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_brojobuli_2026",
+  "title": "Brojobuli",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q118114931",
+    "imdb": "tt7236890",
+    "tmdb": 851630
+  },
+  "last_updated": "2026-12-02"
+}

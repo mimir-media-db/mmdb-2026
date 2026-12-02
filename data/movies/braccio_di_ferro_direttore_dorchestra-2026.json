@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_braccio_di_ferro_direttore_dorchestra_2026",
+  "title": "Braccio di Ferro direttore d'orchestra",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136163014",
+    "imdb": "tt0027031",
+    "tmdb": 184667
+  },
+  "last_updated": "2026-12-02",
+  "runtime_minutes": 8
+}
