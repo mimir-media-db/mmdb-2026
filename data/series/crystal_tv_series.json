@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_crystal_tv_series",
+  "title": "Crystal (TV series)",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q121363747",
+    "imdb": "tt27715192",
+    "tmdb": 225719
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 90
+}
