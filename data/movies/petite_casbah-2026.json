@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_petite_casbah_2026",
+  "title": "Petite Casbah",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141600750",
+    "imdb": "tt43676472",
+    "tmdb": 1729224
+  },
+  "last_updated": "2026-12-02"
+}
