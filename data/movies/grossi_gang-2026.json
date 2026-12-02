@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_grossi_gang_2026",
+  "title": "The Grossi Gang",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141241827",
+    "imdb": "tt5687414",
+    "tmdb": 539398
+  },
+  "last_updated": "2026-12-02"
+}
