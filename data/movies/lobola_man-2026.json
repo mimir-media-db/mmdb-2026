@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_lobola_man_2026",
+  "title": "Lobola Man",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130532670",
+    "imdb": "tt32615298",
+    "tmdb": 1310259
+  },
+  "last_updated": "2026-12-02",
+  "runtime_minutes": 108
+}
