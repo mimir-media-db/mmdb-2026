@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_wrong_end_of_the_rainbow",
+  "title": "Wrong End of the Rainbow",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q123202037",
+    "imdb": "tt27525140",
+    "tmdb": 318011
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}
