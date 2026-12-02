@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_ustaad_bhagat_singh_2026",
+  "title": "Ustaad Bhagat Singh",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q120188867",
+    "imdb": "tt14338246",
+    "tmdb": 868668
+  },
+  "last_updated": "2026-12-02",
+  "release_date": "2026-01-01"
+}
