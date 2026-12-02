@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_cosmic_motors_2026",
+  "title": "Cosmic Motors",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141504990",
+    "imdb": "tt4000884",
+    "tmdb": 1770535
+  },
+  "last_updated": "2026-12-02"
+}
