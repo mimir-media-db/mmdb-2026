@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_talent_for_murder_2026",
+  "title": "A Talent for Murder",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131935663",
+    "imdb": "tt14129116",
+    "tmdb": 1084409
+  },
+  "last_updated": "2026-12-02",
+  "release_date": "2026-09-14",
+  "runtime_minutes": 106
+}

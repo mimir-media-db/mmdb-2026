@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_kotodama_el_camino_del_espejo_2026",
+  "title": "Kotodama: El camino del espejo",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142311464",
+    "imdb": "tt48783320"
+  },
+  "last_updated": "2026-12-02",
+  "release_date": "2026-01-01",
+  "runtime_minutes": 76
+}

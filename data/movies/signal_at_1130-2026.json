@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "m_signal_at_1130_2026",
+  "title": "Signal at 11:30",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142330173",
+    "imdb": "tt48954397"
+  },
+  "last_updated": "2026-12-02"
+}

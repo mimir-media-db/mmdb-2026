@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_princess_2026",
+  "title": "Princess",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q109887826",
+    "imdb": "tt7683668",
+    "tmdb": 588349
+  },
+  "last_updated": "2026-12-02"
+}

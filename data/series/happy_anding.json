@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_happy_anding",
+  "title": "Happy Anding",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141678053",
+    "tmdb": 299764
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_discretion_tv_series",
+  "title": "Discretion (TV series)",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141592222",
+    "imdb": "tt38352985",
+    "tmdb": 300966
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_battle_stations",
+  "title": "Battle Stations",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141961563",
+    "imdb": "tt0810497",
+    "tmdb": 62040
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}

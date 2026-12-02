@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_bandie_2026",
+  "title": "Bandie",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q118114927",
+    "imdb": "tt1219315",
+    "tmdb": 306136
+  },
+  "last_updated": "2026-12-02"
+}

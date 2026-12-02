@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_historys_verdict",
+  "title": "History's Verdict",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141961712",
+    "imdb": "tt4719720",
+    "tmdb": 91260
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}

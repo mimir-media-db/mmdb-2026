@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_narrow_escapes_of_wwii",
+  "title": "Narrow Escapes of WWII",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141961651",
+    "imdb": "tt2397971",
+    "tmdb": 64057
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}

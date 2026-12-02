@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_gone_with_the_rain",
+  "title": "Gone with the Rain",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141745864",
+    "imdb": "tt27951173",
+    "tmdb": 227955
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null,
+  "total_episodes": 37
+}

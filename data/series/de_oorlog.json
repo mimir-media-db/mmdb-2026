@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_de_oorlog",
+  "title": "De Oorlog",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142103925",
+    "imdb": "tt2295317",
+    "tmdb": 37414
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}

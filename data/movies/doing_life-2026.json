@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_doing_life_2026",
+  "title": "Doing Life",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141410306",
+    "imdb": "tt36429458",
+    "tmdb": 1458857
+  },
+  "last_updated": "2026-12-02",
+  "release_date": "2026-10-02"
+}

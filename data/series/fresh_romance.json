@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_fresh_romance",
+  "title": "Fresh Romance",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q138588701",
+    "imdb": "tt37601824",
+    "tmdb": 293670
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}

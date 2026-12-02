@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_raikamal_2026",
+  "title": "Raikamal",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q97251166",
+    "imdb": "tt0048536",
+    "tmdb": 589586
+  },
+  "last_updated": "2026-12-02"
+}

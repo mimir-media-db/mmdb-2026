@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_dream_lands",
+  "title": "The Dream Lands",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q132528485",
+    "imdb": "tt33046070",
+    "tmdb": 247033
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}

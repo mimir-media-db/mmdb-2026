@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_my_bias_is_showing",
+  "title": "My Bias Is Showing?!",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141786800",
+    "imdb": "tt38057031",
+    "tmdb": 298281
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 10
+}

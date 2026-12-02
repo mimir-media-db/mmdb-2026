@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_late_edition_with_wolf_blitzer",
+  "title": "Late Edition with Wolf Blitzer",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q6495211",
+    "imdb": "tt0827847",
+    "tmdb": 11060
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_eternal_fragrance",
+  "title": "The Eternal Fragrance",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q140894172",
+    "imdb": "tt36872458",
+    "tmdb": 251600
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 33
+}

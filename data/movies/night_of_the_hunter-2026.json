@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_night_of_the_hunter_2026",
+  "title": "Night of the Hunter",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q123039367",
+    "imdb": "tt0102533",
+    "tmdb": 243714
+  },
+  "last_updated": "2026-12-02"
+}

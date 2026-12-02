@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_thomas_friends_railway_stories",
+  "title": "Thomas & Friends: Railway Stories",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141488949",
+    "imdb": "tt41006143",
+    "tmdb": 322438
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}

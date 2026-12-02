@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_whisper_man_2026",
+  "title": "The Whisper Man",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q133852597",
+    "imdb": "tt11561116",
+    "tmdb": 860508
+  },
+  "last_updated": "2026-12-02",
+  "release_date": "2026-08-28",
+  "runtime_minutes": 114
+}

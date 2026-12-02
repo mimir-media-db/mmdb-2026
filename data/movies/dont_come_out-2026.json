@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_dont_come_out_2026",
+  "title": "Don't Come Out",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q138336166",
+    "imdb": "tt30225817",
+    "tmdb": 1313253
+  },
+  "last_updated": "2026-12-02",
+  "release_date": "2026-02-16",
+  "runtime_minutes": 106
+}

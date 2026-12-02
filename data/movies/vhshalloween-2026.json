@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_vhshalloween_2026",
+  "title": "V/H/S/Halloween",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q133939679",
+    "imdb": "tt37676033",
+    "tmdb": 1373445
+  },
+  "last_updated": "2026-12-02",
+  "release_date": "2026-10-28",
+  "runtime_minutes": 115
+}
