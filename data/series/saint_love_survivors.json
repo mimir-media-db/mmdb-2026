@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_saint_love_survivors",
+  "title": "Saint Love Survivors",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q137799021",
+    "imdb": "tt39314902",
+    "tmdb": 307012
+  },
+  "last_updated": "2026-12-02",
+  "end_year": 2026,
+  "total_episodes": 12
+}

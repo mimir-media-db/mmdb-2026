@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_student_of_the_year_after_dark",
+  "title": "Student of the Year: After Dark",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141817800",
+    "imdb": "tt28450216"
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 6
+}

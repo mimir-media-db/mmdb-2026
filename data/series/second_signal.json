@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_second_signal",
+  "title": "Second Signal",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q133573434"
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null,
+  "total_episodes": 8
+}
