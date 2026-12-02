@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_heroes_of_war",
+  "title": "Heroes of War",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142103937",
+    "imdb": "tt4571872"
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}
