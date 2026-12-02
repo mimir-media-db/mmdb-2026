@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_so_happy_it_hurts_2026",
+  "title": "So Happy It Hurts",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142235567",
+    "imdb": "tt43562433",
+    "tmdb": 1700897
+  },
+  "last_updated": "2026-12-02",
+  "release_date": "2026-01-01"
+}

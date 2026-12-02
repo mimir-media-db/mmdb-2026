@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_sunayani_2026",
+  "title": "Sunayani",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q118114930",
+    "imdb": "tt0159005",
+    "tmdb": 1031520
+  },
+  "last_updated": "2026-12-02"
+}
