@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_munmu",
+  "title": "Munmu",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q136539132",
+    "imdb": "tt42152429",
+    "tmdb": 301354
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 28
+}
