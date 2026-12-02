@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_bad_seed",
+  "title": "The Bad Seed",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q65091122",
+    "imdb": "tt8540882",
+    "tmdb": 88547
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}

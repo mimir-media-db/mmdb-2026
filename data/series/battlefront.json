@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_battlefront",
+  "title": "Battlefront",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141961648",
+    "imdb": "tt0307722",
+    "tmdb": 215998
+  },
+  "last_updated": "2026-12-02",
+  "end_year": null
+}
