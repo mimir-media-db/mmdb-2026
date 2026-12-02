@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_avengers_endgame_2026",
+  "title": "Avengers: Endgame",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q23781155",
+    "imdb": "tt4154796",
+    "tmdb": 299534
+  },
+  "last_updated": "2026-12-02",
+  "release_date": "2026-09-24",
+  "runtime_minutes": 181
+}

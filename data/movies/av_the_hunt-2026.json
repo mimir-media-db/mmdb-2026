@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_av_the_hunt_2026",
+  "title": "AV The Hunt",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q106994985",
+    "imdb": "tt8131720",
+    "tmdb": 706085
+  },
+  "last_updated": "2026-12-02"
+}
