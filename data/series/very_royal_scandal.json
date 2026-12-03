@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_very_royal_scandal",
+  "title": "A Very Royal Scandal",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q123510199",
+    "imdb": "tt30102397",
+    "tmdb": 244326
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null,
+  "total_episodes": 3
+}
