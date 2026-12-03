@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_wizards_endearment_2026",
+  "title": "The Wizard's Endearment",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142363126",
+    "imdb": "tt32293158",
+    "tmdb": 1288990
+  },
+  "last_updated": "2026-12-03",
+  "release_date": "2026-01-11",
+  "runtime_minutes": 95
+}
