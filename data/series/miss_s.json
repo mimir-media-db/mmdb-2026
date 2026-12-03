@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_miss_s",
+  "title": "Miss S",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q98110003",
+    "imdb": "tt12477900",
+    "tmdb": 108467
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}
