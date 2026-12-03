@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_behind_the_attraction",
+  "title": "Behind the Attraction",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q107639684",
+    "imdb": "tt11069436",
+    "tmdb": 95738
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}

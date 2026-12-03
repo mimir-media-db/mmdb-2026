@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_bangkok_breaking",
+  "title": "Bangkok Breaking",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q108807764",
+    "imdb": "tt14202282",
+    "tmdb": 132158
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}
