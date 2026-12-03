@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_garden_2026",
+  "title": "The Garden",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q138660017",
+    "imdb": "tt0468588",
+    "tmdb": 318561
+  },
+  "last_updated": "2026-12-03"
+}
