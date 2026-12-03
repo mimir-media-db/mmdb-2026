@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_dragon_striker",
+  "title": "Dragon Striker",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q139709802",
+    "imdb": "tt21056976",
+    "tmdb": 204135
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 11
+}
