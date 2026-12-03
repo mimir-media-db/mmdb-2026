@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_show_2026",
+  "title": "The Show",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q109286410",
+    "imdb": "tt9165824",
+    "tmdb": 567910
+  },
+  "last_updated": "2026-12-03",
+  "runtime_minutes": 116
+}
