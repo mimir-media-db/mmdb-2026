@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_bad_guys_a_very_bad_holiday_2026",
+  "title": "The Bad Guys: A Very Bad Holiday",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q122998030",
+    "imdb": "tt28863512",
+    "tmdb": 1046032
+  },
+  "last_updated": "2026-12-03"
+}
