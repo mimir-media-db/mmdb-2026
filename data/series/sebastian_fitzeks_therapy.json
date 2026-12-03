@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_sebastian_fitzeks_therapy",
+  "title": "Sebastian Fitzek's Therapy",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q123163764",
+    "imdb": "tt14962342",
+    "tmdb": 207713
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}

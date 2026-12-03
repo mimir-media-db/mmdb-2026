@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_sweet_sweet",
+  "title": "Sweet Sweet",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q116822550",
+    "tmdb": 133773
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}

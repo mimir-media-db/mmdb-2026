@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_sword_and_the_brocade",
+  "title": "The Sword and the Brocade",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q97280098",
+    "imdb": "tt14236200",
+    "tmdb": 119099
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null,
+  "total_episodes": 45
+}
