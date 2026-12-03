@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_no_man_left_behind",
+  "title": "No Man Left Behind",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q105038782",
+    "imdb": "tt5788694",
+    "tmdb": 67115
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 6
+}
