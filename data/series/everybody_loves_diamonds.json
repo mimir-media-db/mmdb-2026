@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_everybody_loves_diamonds",
+  "title": "Everybody Loves Diamonds",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q123487717",
+    "imdb": "tt13355880",
+    "tmdb": 229183
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null,
+  "total_episodes": 8
+}

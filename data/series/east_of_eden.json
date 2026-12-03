@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_east_of_eden",
+  "title": "East of Eden",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q130633026",
+    "imdb": "tt21097264",
+    "tmdb": 258165
+  },
+  "last_updated": "2026-12-03",
+  "end_year": 2026,
+  "total_seasons": 1,
+  "total_episodes": 7
+}
