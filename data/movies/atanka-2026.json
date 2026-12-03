@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_atanka_2026",
+  "title": "Atanka",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q114836451",
+    "imdb": "tt11428412",
+    "tmdb": 663739
+  },
+  "last_updated": "2026-12-03"
+}

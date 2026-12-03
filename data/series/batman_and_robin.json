@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_batman_and_robin",
+  "title": "Batman and Robin",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q810855",
+    "imdb": "tt0041162",
+    "tmdb": 339975
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}

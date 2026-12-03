@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_as_we_see_it",
+  "title": "As We See It",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q110639762",
+    "imdb": "tt12530128",
+    "tmdb": 139397
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null,
+  "total_episodes": 8
+}

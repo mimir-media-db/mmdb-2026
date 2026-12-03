@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_i_am",
+  "title": "I Am...",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q108167082",
+    "imdb": "tt9165134",
+    "tmdb": 91605
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}

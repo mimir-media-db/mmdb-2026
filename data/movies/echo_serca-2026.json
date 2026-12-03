@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "m_echo_serca_2026",
+  "title": "Echo serca",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q60863229",
+    "imdb": "tt9572668"
+  },
+  "last_updated": "2026-12-03"
+}

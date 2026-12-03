@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_my_deepest_dream",
+  "title": "My Deepest Dream",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q116844514",
+    "imdb": "tt23333038",
+    "tmdb": 116132
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}

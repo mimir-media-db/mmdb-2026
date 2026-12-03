@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_world_war_ii_from_the_frontlines",
+  "title": "World War II: From the Frontlines",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q123399228",
+    "imdb": "tt28756878",
+    "tmdb": 233237
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}

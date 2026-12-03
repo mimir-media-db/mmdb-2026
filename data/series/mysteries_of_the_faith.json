@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_mysteries_of_the_faith",
+  "title": "Mysteries of the Faith",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q123271844",
+    "imdb": "tt29416049",
+    "tmdb": 236505
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 4
+}

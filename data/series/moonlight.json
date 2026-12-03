@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_moonlight",
+  "title": "Moonlight",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q107087951",
+    "imdb": "tt14818618",
+    "tmdb": 125984
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null,
+  "total_episodes": 36
+}

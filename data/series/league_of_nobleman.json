@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_league_of_nobleman",
+  "title": "A League of Nobleman",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q109342667",
+    "imdb": "tt26495428",
+    "tmdb": 128712
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null,
+  "total_episodes": 29
+}

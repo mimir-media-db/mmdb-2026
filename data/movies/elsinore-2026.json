@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_elsinore_2026",
+  "title": "Elsinore",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q137722359",
+    "imdb": "tt37363222",
+    "tmdb": 1599230
+  },
+  "last_updated": "2026-12-03",
+  "release_date": "2026-09-04"
+}

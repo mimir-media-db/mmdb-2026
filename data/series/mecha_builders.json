@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_mecha_builders",
+  "title": "Mecha Builders",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q97358225",
+    "imdb": "tt14731416",
+    "tmdb": 194703
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}

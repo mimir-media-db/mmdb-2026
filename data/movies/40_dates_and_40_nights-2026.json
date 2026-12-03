@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_40_dates_and_40_nights_2026",
+  "title": "40 Dates and 40 Nights",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q139958082",
+    "imdb": "tt33219707",
+    "tmdb": 1431804
+  },
+  "last_updated": "2026-12-03"
+}

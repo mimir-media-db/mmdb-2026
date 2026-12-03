@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_sunshine_girls",
+  "title": "Sunshine Girls",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141107885",
+    "imdb": "tt44230388",
+    "tmdb": 331822
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}

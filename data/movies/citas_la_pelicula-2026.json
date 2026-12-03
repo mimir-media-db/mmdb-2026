@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_citas_la_pelicula_2026",
+  "title": "Citas: la película",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142193293",
+    "imdb": "tt40185366",
+    "tmdb": 1732872
+  },
+  "last_updated": "2026-12-03",
+  "release_date": "2026-01-01"
+}

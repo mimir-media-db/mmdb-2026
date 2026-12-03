@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_blood_coast",
+  "title": "Blood Coast",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q124802119",
+    "imdb": "tt28129282",
+    "tmdb": 216985
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_ready_set_love_tv_series",
+  "title": "Ready, Set, Love (TV series)",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q124706015",
+    "imdb": "tt30842486",
+    "tmdb": 243403
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}

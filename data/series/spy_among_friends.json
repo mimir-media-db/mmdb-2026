@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_spy_among_friends",
+  "title": "A Spy Among Friends",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q113540684",
+    "imdb": "tt15565872",
+    "tmdb": 138624
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 6
+}

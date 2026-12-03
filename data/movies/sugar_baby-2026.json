@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_sugar_baby_2026",
+  "title": "Sugar baby",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131322979",
+    "imdb": "tt30225465",
+    "tmdb": 1267217
+  },
+  "last_updated": "2026-12-03",
+  "runtime_minutes": 103
+}

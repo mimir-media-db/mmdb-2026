@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_take_1",
+  "title": "Take 1",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q114234890",
+    "imdb": "tt22071828",
+    "tmdb": 210267
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null,
+  "total_episodes": 7
+}

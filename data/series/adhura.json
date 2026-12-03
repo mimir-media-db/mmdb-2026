@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_adhura",
+  "title": "Adhura",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q120962347",
+    "imdb": "tt19868286",
+    "tmdb": 201085
+  },
+  "last_updated": "2026-12-03",
+  "end_year": null
+}
