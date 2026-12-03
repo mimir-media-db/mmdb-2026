@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_1999_2026",
+  "title": "1999",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130846660",
+    "imdb": "tt9047754",
+    "tmdb": 488549
+  },
+  "last_updated": "2026-12-03"
+}
