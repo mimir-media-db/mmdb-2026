@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_caroline_and_friends",
+  "title": "Caroline and Friends",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q739691",
+    "imdb": "tt5591552",
+    "tmdb": 71384
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 52
+}
