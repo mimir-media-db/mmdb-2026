@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_long_winter_2026",
+  "title": "A Long Winter",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136673076",
+    "imdb": "tt38220998",
+    "tmdb": 1534221
+  },
+  "last_updated": "2026-12-06",
+  "release_date": "2026-09-04"
+}

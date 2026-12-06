@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_land_2026",
+  "title": "The Land",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131358846",
+    "imdb": "tt14345386",
+    "tmdb": 860810
+  },
+  "last_updated": "2026-12-06",
+  "runtime_minutes": 103
+}
