@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_great_british_bake_off_second_helpings",
+  "title": "The Great British Bake Off: Second Helpings",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142393036"
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null
+}
