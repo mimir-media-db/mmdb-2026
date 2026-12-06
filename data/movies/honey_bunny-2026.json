@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_honey_bunny_2026",
+  "title": "Honey Bunny",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q140851149",
+    "imdb": "tt39904829"
+  },
+  "last_updated": "2026-12-06",
+  "release_date": "2026-01-30",
+  "runtime_minutes": 97
+}

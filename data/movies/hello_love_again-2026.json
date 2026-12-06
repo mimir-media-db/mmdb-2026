@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_hello_love_again_2026",
+  "title": "Hello, Love, Again",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q125993684",
+    "imdb": "tt32401874",
+    "tmdb": 1292359
+  },
+  "last_updated": "2026-12-06"
+}
