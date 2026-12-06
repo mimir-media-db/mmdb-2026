@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_frankie_freako_2026",
+  "title": "Frankie Freako",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130447162",
+    "imdb": "tt32203531",
+    "tmdb": 1127407
+  },
+  "last_updated": "2026-12-06",
+  "runtime_minutes": 85
+}
