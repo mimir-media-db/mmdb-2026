@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_separated_at_birth",
+  "title": "Separated at Birth",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142393174"
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null
+}
