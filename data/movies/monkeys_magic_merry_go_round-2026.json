@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_monkeys_magic_merry_go_round_2026",
+  "title": "Monkeys Magic Merry Go Round",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141475418",
+    "imdb": "tt32881442",
+    "tmdb": 1314829
+  },
+  "last_updated": "2026-12-06"
+}
