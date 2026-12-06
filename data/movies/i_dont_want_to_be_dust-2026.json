@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_i_dont_want_to_be_dust_2026",
+  "title": "I Don't Want to Be Dust",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q135454925",
+    "imdb": "tt8693358",
+    "tmdb": 675064
+  },
+  "last_updated": "2026-12-06",
+  "runtime_minutes": 80
+}
