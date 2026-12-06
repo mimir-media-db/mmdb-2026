@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_gentle_spirit_2026",
+  "title": "A Gentle Spirit",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q118215372",
+    "imdb": "tt0242590",
+    "tmdb": 352024
+  },
+  "last_updated": "2026-12-06",
+  "runtime_minutes": 11
+}
