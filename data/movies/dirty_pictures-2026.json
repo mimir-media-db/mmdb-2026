@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_dirty_pictures_2026",
+  "title": "Dirty Pictures",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q129175226",
+    "imdb": "tt1592855",
+    "tmdb": 73852
+  },
+  "last_updated": "2026-12-06"
+}

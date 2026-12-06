@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_dans_ma_tete_un_rondpoint_2026",
+  "title": "Dans ma tête un rond-point",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136565780",
+    "imdb": "tt5046054",
+    "tmdb": 370884
+  },
+  "last_updated": "2026-12-06",
+  "runtime_minutes": 90
+}

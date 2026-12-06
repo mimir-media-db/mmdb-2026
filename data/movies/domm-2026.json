@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_domm_2026",
+  "title": "Domm",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q135466588",
+    "imdb": "tt30889542",
+    "tmdb": 1215818
+  },
+  "last_updated": "2026-12-06",
+  "runtime_minutes": 128
+}
