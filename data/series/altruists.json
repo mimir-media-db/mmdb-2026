@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_altruists",
+  "title": "The Altruists",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q135470331",
+    "imdb": "tt36786185",
+    "tmdb": 308007
+  },
+  "last_updated": "2026-12-06",
+  "end_year": 2026
+}
