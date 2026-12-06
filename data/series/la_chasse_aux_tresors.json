@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_la_chasse_aux_tresors",
+  "title": "La Chasse aux trésors",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142154230",
+    "imdb": "tt0805811",
+    "tmdb": 112536
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null
+}
