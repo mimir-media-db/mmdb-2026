@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_being_gordon_ramsay",
+  "title": "Being Gordon Ramsay",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142392523",
+    "imdb": "tt33241079",
+    "tmdb": 262273
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null
+}
