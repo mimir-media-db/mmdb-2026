@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_butterfly_jam_2026",
+  "title": "Butterfly Jam",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136441473",
+    "imdb": "tt15005870",
+    "tmdb": 920647
+  },
+  "last_updated": "2026-12-06",
+  "release_date": "2026-05-13",
+  "runtime_minutes": 102
+}
