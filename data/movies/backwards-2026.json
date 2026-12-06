@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_backwards_2026",
+  "title": "Backwards",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q118215373",
+    "imdb": "tt13748560",
+    "tmdb": 999117
+  },
+  "last_updated": "2026-12-06",
+  "runtime_minutes": 112
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_floor",
+  "title": "The Floor",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q124031677",
+    "imdb": "tt7914040",
+    "tmdb": 231730
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null
+}

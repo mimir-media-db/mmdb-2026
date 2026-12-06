@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_on_your_ground",
+  "title": "On Your Ground",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141727976",
+    "imdb": "tt44981510",
+    "tmdb": 302986
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 10
+}

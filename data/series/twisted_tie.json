@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_twisted_tie",
+  "title": "Twisted Tie",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142385303",
+    "imdb": "tt48409766",
+    "tmdb": 318634
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null
+}

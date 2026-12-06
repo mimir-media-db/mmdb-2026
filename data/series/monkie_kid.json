@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_monkie_kid",
+  "title": "Monkie Kid",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q124477201",
+    "imdb": "tt12415378",
+    "tmdb": 106251
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null
+}

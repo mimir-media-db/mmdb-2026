@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_hail_mary_2026",
+  "title": "Hail Mary",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142323676",
+    "imdb": "tt44090225",
+    "tmdb": 1704200
+  },
+  "last_updated": "2026-12-06",
+  "release_date": "2026-01-01",
+  "runtime_minutes": 152
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_jetty",
+  "title": "The Jetty",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q122942062",
+    "imdb": "tt28775005",
+    "tmdb": 233324
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null,
+  "total_episodes": 4
+}

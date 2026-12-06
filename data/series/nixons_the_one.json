@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_nixons_the_one",
+  "title": "Nixon's the One",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q109040089",
+    "imdb": "tt2585194",
+    "tmdb": 89399
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_badinter_2026",
+  "title": "Badinter",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142388186",
+    "imdb": "tt40244744",
+    "tmdb": 1575408
+  },
+  "last_updated": "2026-12-06"
+}

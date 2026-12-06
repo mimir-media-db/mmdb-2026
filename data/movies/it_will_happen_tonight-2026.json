@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_it_will_happen_tonight_2026",
+  "title": "It Will Happen Tonight",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q138095047",
+    "imdb": "tt37341481",
+    "tmdb": 1499546
+  },
+  "last_updated": "2026-12-06",
+  "release_date": "2026-09-05",
+  "runtime_minutes": 103
+}
