@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_vought_rising",
+  "title": "Vought Rising",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q135409831",
+    "imdb": "tt33041431",
+    "tmdb": 259878
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null
+}
