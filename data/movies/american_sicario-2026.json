@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_american_sicario_2026",
+  "title": "American Sicario",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q125993482",
+    "imdb": "tt13322120",
+    "tmdb": 893297
+  },
+  "last_updated": "2026-12-06",
+  "runtime_minutes": 101
+}
