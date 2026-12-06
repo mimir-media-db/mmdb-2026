@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_northumbria_mysteries",
+  "title": "The Northumbria Mysteries",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142386361",
+    "imdb": "tt41266040",
+    "tmdb": 328674
+  },
+  "last_updated": "2026-12-06",
+  "end_year": null
+}
