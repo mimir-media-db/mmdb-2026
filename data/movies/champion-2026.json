@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_champion_2026",
+  "title": "The Champion",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141872783",
+    "imdb": "tt0002744",
+    "tmdb": 803720
+  },
+  "last_updated": "2026-12-10"
+}

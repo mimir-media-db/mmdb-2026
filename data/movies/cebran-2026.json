@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_cebran_2026",
+  "title": "Cebran",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142339201",
+    "imdb": "tt45119333",
+    "tmdb": 1729900
+  },
+  "last_updated": "2026-12-10",
+  "release_date": "2026-08-28",
+  "runtime_minutes": 95
+}
