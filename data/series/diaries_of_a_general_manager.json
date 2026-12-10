@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_diaries_of_a_general_manager",
+  "title": "The Diaries of a General Manager",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q6401764",
+    "imdb": "tt13911128",
+    "tmdb": 314238
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}
