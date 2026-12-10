@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_pearl_comb_2026",
+  "title": "The Pearl Comb",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q138357518",
+    "imdb": "tt33019528",
+    "tmdb": 1445698
+  },
+  "last_updated": "2026-12-10"
+}
