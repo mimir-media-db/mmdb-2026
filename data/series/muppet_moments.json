@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_muppet_moments",
+  "title": "Muppet Moments",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q75727960",
+    "imdb": "tt4555736",
+    "tmdb": 110521
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}
