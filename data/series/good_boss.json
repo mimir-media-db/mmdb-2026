@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_good_boss",
+  "title": "The Good Boss",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142442161",
+    "imdb": "tt38811120"
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}
