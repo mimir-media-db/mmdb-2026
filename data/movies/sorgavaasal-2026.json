@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_sorgavaasal_2026",
+  "title": "Sorgavaasal",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130611913",
+    "imdb": "tt27179695",
+    "tmdb": 1323267
+  },
+  "last_updated": "2026-12-10"
+}

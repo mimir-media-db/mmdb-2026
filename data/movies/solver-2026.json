@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_solver_2026",
+  "title": "Solver",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130647758",
+    "imdb": "tt5963132",
+    "tmdb": 467597
+  },
+  "last_updated": "2026-12-10",
+  "runtime_minutes": 88
+}

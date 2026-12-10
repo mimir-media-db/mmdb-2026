@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_skateshop_2026",
+  "title": "Skateshop",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130647749",
+    "imdb": "tt10928872",
+    "tmdb": 900427
+  },
+  "last_updated": "2026-12-10",
+  "runtime_minutes": 62
+}
