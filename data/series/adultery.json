@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_adultery",
+  "title": "Adultery",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142319455",
+    "imdb": "tt36119015",
+    "tmdb": 338641
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}
