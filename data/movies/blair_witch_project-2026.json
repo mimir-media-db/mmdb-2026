@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_blair_witch_project_2026",
+  "title": "Blair Witch Project",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142394978",
+    "imdb": "tt32082826",
+    "tmdb": 1122220
+  },
+  "last_updated": "2026-12-10"
+}
