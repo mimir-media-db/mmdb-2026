@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_power_origins",
+  "title": "Power: Origins",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q138993658",
+    "imdb": "tt31715584",
+    "tmdb": 277445
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}
