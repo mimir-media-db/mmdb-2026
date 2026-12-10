@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_imposters_2026",
+  "title": "Imposters",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q139822839",
+    "imdb": "tt37340919",
+    "tmdb": 1439881
+  },
+  "last_updated": "2026-12-10",
+  "release_date": "2026-01-01"
+}
