@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "m_yamudu_2026",
+  "title": "Yamudu",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141043660",
+    "imdb": "tt43730020"
+  },
+  "last_updated": "2026-12-10"
+}
