@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_november_1963_2026",
+  "title": "November 1963",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q132168877",
+    "imdb": "tt9219630",
+    "tmdb": 1287520
+  },
+  "last_updated": "2026-12-10",
+  "release_date": "2026-11-24",
+  "runtime_minutes": 120
+}
