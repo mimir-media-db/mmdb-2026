@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_joey_and_ella_2026",
+  "title": "Joey and Ella",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130640108",
+    "imdb": "tt11465676",
+    "tmdb": 849877
+  },
+  "last_updated": "2026-12-10",
+  "runtime_minutes": 89
+}
