@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_last_island_2026",
+  "title": "The Last island",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141961456",
+    "imdb": "tt32647947"
+  },
+  "last_updated": "2026-12-10",
+  "runtime_minutes": 74
+}
