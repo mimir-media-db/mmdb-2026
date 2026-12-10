@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_tom_and_jerry_singapore",
+  "title": "Tom and Jerry Singapore",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q133491380",
+    "imdb": "tt28500997",
+    "tmdb": 217288
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 7
+}

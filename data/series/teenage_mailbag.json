@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_teenage_mailbag",
+  "title": "Teenage Mailbag",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q17056094",
+    "imdb": "tt3737620"
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}

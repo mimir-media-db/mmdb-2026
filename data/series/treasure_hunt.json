@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_treasure_hunt",
+  "title": "Treasure Hunt",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q352219",
+    "imdb": "tt0196297",
+    "tmdb": 46
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null,
+  "total_episodes": 106
+}
