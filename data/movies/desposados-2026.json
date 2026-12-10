@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_desposados_2026",
+  "title": "Desposados",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142402313",
+    "imdb": "tt39627892"
+  },
+  "last_updated": "2026-12-10",
+  "release_date": "2026-01-01"
+}
