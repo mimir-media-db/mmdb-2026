@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_vox_populi",
+  "title": "Vox Populi",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q17032124"
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}
