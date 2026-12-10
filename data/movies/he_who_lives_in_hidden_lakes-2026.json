@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_he_who_lives_in_hidden_lakes_2026",
+  "title": "He Who Lives in Hidden Lakes",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130617299",
+    "imdb": "tt10695408",
+    "tmdb": 793249
+  },
+  "last_updated": "2026-12-10",
+  "runtime_minutes": 96
+}
