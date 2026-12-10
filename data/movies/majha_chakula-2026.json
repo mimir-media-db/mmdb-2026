@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_majha_chakula_2026",
+  "title": "Majha Chakula",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q117354101",
+    "imdb": "tt0110441",
+    "tmdb": 700988
+  },
+  "last_updated": "2026-12-10"
+}

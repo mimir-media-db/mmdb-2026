@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_miz_behaviour_2026",
+  "title": "Miz Behaviour",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130640209",
+    "imdb": "tt15787858",
+    "tmdb": 976094
+  },
+  "last_updated": "2026-12-10"
+}
