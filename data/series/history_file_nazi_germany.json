@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_history_file_nazi_germany",
+  "title": "History File: Nazi Germany",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141961851",
+    "imdb": "tt1785933"
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}

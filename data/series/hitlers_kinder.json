@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_hitlers_kinder",
+  "title": "Hitlers Kinder",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141961703",
+    "imdb": "tt3593178",
+    "tmdb": 104707
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}

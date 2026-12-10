@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_hitlers_frauen",
+  "title": "Hitlers Frauen",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141961570",
+    "imdb": "tt0282302",
+    "tmdb": 99895
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}
