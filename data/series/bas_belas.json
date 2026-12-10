@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_bas_belas",
+  "title": "Baş Belası",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q112776215",
+    "imdb": "tt14588158",
+    "tmdb": 126416
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}

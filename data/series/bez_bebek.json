@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_bez_bebek",
+  "title": "Bez Bebek",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q6419516",
+    "imdb": "tt2154793",
+    "tmdb": 49668
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}
