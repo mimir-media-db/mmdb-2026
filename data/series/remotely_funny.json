@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_remotely_funny",
+  "title": "Remotely Funny",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q28549794"
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 20
+}
