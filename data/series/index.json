@@ -203,6 +203,13 @@
     "path": "data/series/adolf_hitlers_war.json"
   },
   {
+    "id": "s_adultery",
+    "title": "Adultery",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/adultery.json"
+  },
+  {
     "id": "s_adventure_time_side_quests_2026",
     "title": "Adventure Time: Side Quests",
     "start_year": 2026,
@@ -362,6 +369,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/alley_cats-2026.json"
+  },
+  {
+    "id": "s_altaghriba_alfilistinia",
+    "title": "Al-Taghriba Al-Filistinia",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/altaghriba_alfilistinia.json"
   },
   {
     "id": "s_altruists",
@@ -798,6 +812,13 @@
     "path": "data/series/barrio_esperanza-2026.json"
   },
   {
+    "id": "s_bas_belas",
+    "title": "Baş Belası",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/bas_belas.json"
+  },
+  {
     "id": "s_basic_bitch_brum_2026",
     "title": "Basic Bitch Bærum",
     "start_year": 2026,
@@ -852,6 +873,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/beauty-2026.json"
+  },
+  {
+    "id": "s_beauty_and_the_beast_a_30th_celebration",
+    "title": "Beauty and the Beast: A 30th Celebration",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/beauty_and_the_beast_a_30th_celebration.json"
   },
   {
     "id": "s_because_of_inul",
@@ -964,6 +992,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/beywarriors_cyborg.json"
+  },
+  {
+    "id": "s_bez_bebek",
+    "title": "Bez Bebek",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/bez_bebek.json"
   },
   {
     "id": "s_biarkan_hati_bicara",
@@ -1232,6 +1267,13 @@
     "path": "data/series/boroughs-2026.json"
   },
   {
+    "id": "s_bose_bauten",
+    "title": "Böse Bauten",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/bose_bauten.json"
+  },
+  {
     "id": "s_box",
     "title": "The Box",
     "start_year": 2026,
@@ -1498,6 +1540,13 @@
     "path": "data/series/cavalcade_of_stars.json"
   },
   {
+    "id": "s_celebrity_masterchef_tamil",
+    "title": "Celebrity MasterChef Tamil",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/celebrity_masterchef_tamil.json"
+  },
+  {
     "id": "s_cellule_de_crise",
     "title": "Cellule de crise",
     "start_year": 2026,
@@ -1559,6 +1608,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/chocomimi.json"
+  },
+  {
+    "id": "s_choque_de_cultura_a_serie",
+    "title": "Choque de Cultura – A Série",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/choque_de_cultura_a_serie.json"
   },
   {
     "id": "s_chosen_in_the_wild_with_bear_grylls",
@@ -1685,6 +1741,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/collider_interviews_melanie_lynskey_says_she_is_the_audience_surrogate_in_the_tattooist_of_auschwitz.json"
+  },
+  {
+    "id": "s_combat_dealers",
+    "title": "Combat Dealers",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/combat_dealers.json"
   },
   {
     "id": "s_come_home_love_like_mother_like_daughter",
@@ -1827,6 +1890,13 @@
     "path": "data/series/count_of_monte_cristo.json"
   },
   {
+    "id": "s_countdown_zum_untergang_das_lange_ende_des_zweiten_weltkrieges",
+    "title": "Countdown zum Untergang - Das lange Ende des Zweiten Weltkrieges",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/countdown_zum_untergang_das_lange_ende_des_zweiten_weltkrieges.json"
+  },
+  {
     "id": "s_countdown_zur_diktatur",
     "title": "Countdown zur Diktatur",
     "start_year": 2026,
@@ -1951,6 +2021,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/dan_z_insyaallah_cinta-2026.json"
+  },
+  {
+    "id": "s_dancing_with_the_tide",
+    "title": "Dancing with the Tide",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/dancing_with_the_tide.json"
   },
   {
     "id": "s_danse_avec_les_poissons",
@@ -2107,11 +2184,25 @@
     "path": "data/series/denpa_shonen_teki_kensho_seikatsu.json"
   },
   {
+    "id": "s_dentro",
+    "title": "Dentro",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/dentro.json"
+  },
+  {
     "id": "s_derren_brown_plays_russian_roulette_live",
     "title": "Derren Brown Plays Russian Roulette Live",
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/derren_brown_plays_russian_roulette_live.json"
+  },
+  {
+    "id": "s_deva_shappath",
+    "title": "Deva Shappath",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/deva_shappath.json"
   },
   {
     "id": "s_devils",
@@ -2142,6 +2233,13 @@
     "path": "data/series/dia_yang_kau_pilih.json"
   },
   {
+    "id": "s_diaries_of_a_general_manager",
+    "title": "The Diaries of a General Manager",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/diaries_of_a_general_manager.json"
+  },
+  {
     "id": "s_did_someone_happen_to_mention_me",
     "title": "Did Someone Happen to Mention Me?",
     "start_year": 2026,
@@ -2156,11 +2254,25 @@
     "path": "data/series/die_falle_der_gerti_b.json"
   },
   {
+    "id": "s_die_friesenjunkies",
+    "title": "Die Friesenjunkies",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/die_friesenjunkies.json"
+  },
+  {
     "id": "s_die_geschichte_mitteldeutschlands",
     "title": "Die Geschichte Mitteldeutschlands",
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/die_geschichte_mitteldeutschlands.json"
+  },
+  {
+    "id": "s_die_hitlerchronik",
+    "title": "Die Hitler-Chronik",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/die_hitlerchronik.json"
   },
   {
     "id": "s_die_maiwald_2025",
@@ -2933,6 +3045,13 @@
     "path": "data/series/fool_in_love.json"
   },
   {
+    "id": "s_for_real",
+    "title": "For Real",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/for_real.json"
+  },
+  {
     "id": "s_forever_home",
     "title": "Forever Home",
     "start_year": 2026,
@@ -3022,6 +3141,13 @@
     "start_year": 2026,
     "end_year": 2026,
     "path": "data/series/furia-2026.json"
+  },
+  {
+    "id": "s_furious",
+    "title": "Furious",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/furious.json"
   },
   {
     "id": "s_furious_2026",
@@ -3241,6 +3367,13 @@
     "path": "data/series/gone_with_the_rain.json"
   },
   {
+    "id": "s_good_boss",
+    "title": "The Good Boss",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/good_boss.json"
+  },
+  {
     "id": "s_good_days_2026",
     "title": "Good Days",
     "start_year": 2026,
@@ -3302,6 +3435,13 @@
     "start_year": 2025,
     "end_year": 2025,
     "path": "data/series/great_chimera-2025.json"
+  },
+  {
+    "id": "s_great_hearts_of_courage",
+    "title": "Great Hearts of Courage",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/great_hearts_of_courage.json"
   },
   {
     "id": "s_great_king_munmu",
@@ -3414,6 +3554,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/half_man-2026.json"
+  },
+  {
+    "id": "s_hamlet",
+    "title": "Hamlet",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/hamlet.json"
   },
   {
     "id": "s_hannari_kikutaro",
@@ -3661,11 +3808,25 @@
     "path": "data/series/histoire_de_lantisemitisme.json"
   },
   {
+    "id": "s_history_file_nazi_germany",
+    "title": "History File: Nazi Germany",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/history_file_nazi_germany.json"
+  },
+  {
     "id": "s_historys_greatest_escapes_with_morgan_freeman",
     "title": "History's Greatest Escapes with Morgan Freeman",
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/historys_greatest_escapes_with_morgan_freeman.json"
+  },
+  {
+    "id": "s_historys_raiders",
+    "title": "History's Raiders",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/historys_raiders.json"
   },
   {
     "id": "s_historys_verdict",
@@ -3689,6 +3850,13 @@
     "path": "data/series/hitler_eine_bilanz.json"
   },
   {
+    "id": "s_hitlers_frauen",
+    "title": "Hitlers Frauen",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/hitlers_frauen.json"
+  },
+  {
     "id": "s_hitlers_handmaidens",
     "title": "Hitler's Handmaidens",
     "start_year": 2026,
@@ -3696,11 +3864,25 @@
     "path": "data/series/hitlers_handmaidens.json"
   },
   {
+    "id": "s_hitlers_kinder",
+    "title": "Hitlers Kinder",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/hitlers_kinder.json"
+  },
+  {
     "id": "s_hitlers_manager",
     "title": "Hitlers Manager",
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/hitlers_manager.json"
+  },
+  {
+    "id": "s_hitlers_propaganda_machine",
+    "title": "Hitler's Propaganda Machine",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/hitlers_propaganda_machine.json"
   },
   {
     "id": "s_hitlers_sklaven_geschichte_der_nszwangsarbeiter",
@@ -3750,6 +3932,13 @@
     "start_year": 2025,
     "end_year": null,
     "path": "data/series/hollywood_arts-2025.json"
+  },
+  {
+    "id": "s_home_to_harmony",
+    "title": "Home to Harmony",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/home_to_harmony.json"
   },
   {
     "id": "s_honour_2026",
@@ -3876,6 +4065,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/i_was_a_child_in_the_holocaust.json"
+  },
+  {
+    "id": "s_i_will_always_save_you",
+    "title": "I Will Always Save You",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/i_will_always_save_you.json"
   },
   {
     "id": "s_i_will_find_you",
@@ -4067,6 +4263,13 @@
     "path": "data/series/infinite_10_days.json"
   },
   {
+    "id": "s_ingorgo",
+    "title": "Ingorgo",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/ingorgo.json"
+  },
+  {
     "id": "s_inheritance",
     "title": "The Inheritance",
     "start_year": 2026,
@@ -4114,6 +4317,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/iq_160-2026.json"
+  },
+  {
+    "id": "s_irelands_nazis",
+    "title": "Ireland's Nazis",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/irelands_nazis.json"
   },
   {
     "id": "s_island_nation",
@@ -4662,6 +4872,13 @@
     "path": "data/series/land_inzicht.json"
   },
   {
+    "id": "s_land_of_mills_money",
+    "title": "Land of Mills & Money",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/land_of_mills_money.json"
+  },
+  {
     "id": "s_land_of_sin_2026",
     "title": "Land of Sin",
     "start_year": 2026,
@@ -5047,6 +5264,27 @@
     "path": "data/series/live_to_100_secrets_of_the_blue_zones.json"
   },
   {
+    "id": "s_living_with_hitler",
+    "title": "Living with Hitler",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/living_with_hitler.json"
+  },
+  {
+    "id": "s_lo_chudail_chali_sasural",
+    "title": "Lo Chudail Chali Sasural",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/lo_chudail_chali_sasural.json"
+  },
+  {
+    "id": "s_look_me_in_the_eye",
+    "title": "Look Me In The Eye",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/look_me_in_the_eye.json"
+  },
+  {
     "id": "s_lor_bleu_2026",
     "title": "L'Or bleu",
     "start_year": 2026,
@@ -5164,6 +5402,13 @@
     "start_year": 2025,
     "end_year": null,
     "path": "data/series/love_phobia-2025.json"
+  },
+  {
+    "id": "s_love_story",
+    "title": "Love Story",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/love_story.json"
   },
   {
     "id": "s_love_story_2026",
@@ -5740,6 +5985,13 @@
     "path": "data/series/mission_mompossible.json"
   },
   {
+    "id": "s_mission_possessable",
+    "title": "Mission Possessable",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/mission_possessable.json"
+  },
+  {
     "id": "s_misto_zlocinu_zlin_2026",
     "title": "Místo zločinu Zlín",
     "start_year": 2026,
@@ -5950,6 +6202,13 @@
     "path": "data/series/munmu.json"
   },
   {
+    "id": "s_muppet_moments",
+    "title": "Muppet Moments",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/muppet_moments.json"
+  },
+  {
     "id": "s_murder_of_jonbenet_ramsey",
     "title": "The Murder of JonBenét Ramsey",
     "start_year": 2026,
@@ -6060,6 +6319,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/my_secret_vampire.json"
+  },
+  {
+    "id": "s_my_sugarcoated_mafia_boss",
+    "title": "My Sugar-Coated Mafia Boss",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/my_sugarcoated_mafia_boss.json"
   },
   {
     "id": "s_mysteries_of_the_faith",
@@ -6242,6 +6508,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/newsfront.json"
+  },
+  {
+    "id": "s_next_persian_star",
+    "title": "Next Persian Star",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/next_persian_star.json"
   },
   {
     "id": "s_nieuws_uit_de_ruimte",
@@ -6720,6 +6993,13 @@
     "path": "data/series/parttime_wife.json"
   },
   {
+    "id": "s_parwarish",
+    "title": "Parwarish",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/parwarish.json"
+  },
+  {
     "id": "s_path_to_creation",
     "title": "Path to Creation",
     "start_year": 2026,
@@ -6949,6 +7229,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/power_legacy.json"
+  },
+  {
+    "id": "s_power_origins",
+    "title": "Power: Origins",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/power_origins.json"
   },
   {
     "id": "s_practical_guide_to_love_2026",
@@ -7327,6 +7614,13 @@
     "start_year": 2025,
     "end_year": null,
     "path": "data/series/remarried_empress-2025.json"
+  },
+  {
+    "id": "s_remotely_funny",
+    "title": "Remotely Funny",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/remotely_funny.json"
   },
   {
     "id": "s_renegades",
@@ -7854,6 +8148,13 @@
     "path": "data/series/serial_killer.json"
   },
   {
+    "id": "s_sevdam_alabora",
+    "title": "Sevdam Alabora",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/sevdam_alabora.json"
+  },
+  {
     "id": "s_sevdigim_sensin",
     "title": "Sevdiğim Sensin",
     "start_year": 2026,
@@ -7943,6 +8244,20 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/sihame.json"
+  },
+  {
+    "id": "s_sihirli_annem",
+    "title": "Sihirli Annem",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/sihirli_annem.json"
+  },
+  {
+    "id": "s_silence_of_the_sultanate_shadow_of_the_throne",
+    "title": "Silence of the Sultanate: Shadow of the Throne",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/silence_of_the_sultanate_shadow_of_the_throne.json"
   },
   {
     "id": "s_silent_night",
@@ -8281,6 +8596,13 @@
     "path": "data/series/stalin.json"
   },
   {
+    "id": "s_standpunkte",
+    "title": "Standpunkte",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/standpunkte.json"
+  },
+  {
     "id": "s_star_city",
     "title": "Star City",
     "start_year": 2026,
@@ -8309,6 +8631,13 @@
     "path": "data/series/sterling_point-2026.json"
   },
   {
+    "id": "s_steve_allen_show",
+    "title": "The Steve Allen Show",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/steve_allen_show.json"
+  },
+  {
     "id": "s_still_shining_2026",
     "title": "Still Shining",
     "start_year": 2026,
@@ -8328,6 +8657,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/stonehouse.json"
+  },
+  {
+    "id": "s_story_untold",
+    "title": "The Story Untold",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/story_untold.json"
   },
   {
     "id": "s_straight_to_hell_2026",
@@ -8680,6 +9016,13 @@
     "path": "data/series/teen_mom_the_next_chapter.json"
   },
   {
+    "id": "s_teenage_mailbag",
+    "title": "Teenage Mailbag",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/teenage_mailbag.json"
+  },
+  {
     "id": "s_teilean",
     "title": "An t-Eilean",
     "start_year": 2026,
@@ -8925,6 +9268,13 @@
     "path": "data/series/tobat_jatuh_cinta.json"
   },
   {
+    "id": "s_tom_and_jerry_singapore",
+    "title": "Tom and Jerry Singapore",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/tom_and_jerry_singapore.json"
+  },
+  {
     "id": "s_tonight_i_have_a_date_with_a_serial_killer",
     "title": "Tonight, I Have a Date with a Serial Killer",
     "start_year": 2026,
@@ -8993,6 +9343,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/trap_called_desire-2026.json"
+  },
+  {
+    "id": "s_treasure_hunt",
+    "title": "Treasure Hunt",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/treasure_hunt.json"
   },
   {
     "id": "s_treasure_island",
@@ -9238,6 +9595,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/un_paso_hacia_ti-2026.json"
+  },
+  {
+    "id": "s_una_finestra_vista_lago",
+    "title": "Una finestra vista lago",
+    "start_year": 2026,
+    "end_year": 2026,
+    "path": "data/series/una_finestra_vista_lago.json"
   },
   {
     "id": "s_unacceptable_2026",
@@ -9576,6 +9940,13 @@
     "path": "data/series/vought_rising.json"
   },
   {
+    "id": "s_vox_populi",
+    "title": "Vox Populi",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/vox_populi.json"
+  },
+  {
     "id": "s_vragenuur",
     "title": "Vragenuur",
     "start_year": 2026,
@@ -9611,6 +9982,13 @@
     "path": "data/series/wall.json"
   },
   {
+    "id": "s_wall_song",
+    "title": "The Wall Song",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/wall_song.json"
+  },
+  {
     "id": "s_walsh_sisters",
     "title": "The Walsh Sisters",
     "start_year": 2026,
@@ -9623,6 +10001,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/war_of_thorns.json"
+  },
+  {
+    "id": "s_wash_wars",
+    "title": "Wash Wars",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/wash_wars.json"
   },
   {
     "id": "s_way_out_2026",
@@ -9847,6 +10232,13 @@
     "start_year": 2026,
     "end_year": null,
     "path": "data/series/wnba_on_cbs.json"
+  },
+  {
+    "id": "s_wo_men_de_lan_diao_shi_guang",
+    "title": "Wo men de lan diao shi guang",
+    "start_year": 2026,
+    "end_year": null,
+    "path": "data/series/wo_men_de_lan_diao_shi_guang.json"
   },
   {
     "id": "s_woman_of_substance_2026",
