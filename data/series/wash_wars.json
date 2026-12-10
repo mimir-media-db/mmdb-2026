@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_wash_wars",
+  "title": "Wash Wars",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142441949",
+    "imdb": "tt13998226"
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}

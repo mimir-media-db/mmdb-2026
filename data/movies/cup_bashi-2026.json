@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_cup_bashi_2026",
+  "title": "Cup Bashi",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141142567",
+    "imdb": "tt37424334",
+    "tmdb": 1719518
+  },
+  "last_updated": "2026-12-10"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_last_chance_motel_2026",
+  "title": "Last Chance Motel",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141734720",
+    "imdb": "tt35180305",
+    "tmdb": 1454834
+  },
+  "last_updated": "2026-12-10",
+  "release_date": "2026-10-06",
+  "runtime_minutes": 87
+}

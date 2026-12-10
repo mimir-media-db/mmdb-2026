@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_next_persian_star",
+  "title": "Next Persian Star",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q7021101"
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}

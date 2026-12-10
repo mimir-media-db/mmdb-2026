@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_sihirli_annem",
+  "title": "Sihirli Annem",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q6577336",
+    "imdb": "tt0426790",
+    "tmdb": 121879
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null,
+  "total_seasons": 7,
+  "total_episodes": 240
+}

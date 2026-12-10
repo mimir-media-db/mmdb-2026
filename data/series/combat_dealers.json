@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_combat_dealers",
+  "title": "Combat Dealers",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142066700",
+    "imdb": "tt3730294",
+    "tmdb": 102881
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}

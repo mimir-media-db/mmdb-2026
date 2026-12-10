@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_kaali_kheti_2026",
+  "title": "Kaali Kheti",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142273109",
+    "imdb": "tt42854785",
+    "tmdb": 1698932
+  },
+  "last_updated": "2026-12-10"
+}

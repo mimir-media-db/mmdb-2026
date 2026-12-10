@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_debakanya_2026",
+  "title": "Debakanya",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142273902",
+    "imdb": "tt50464011",
+    "tmdb": 1840180
+  },
+  "last_updated": "2026-12-10",
+  "release_date": "2026-11-20",
+  "runtime_minutes": 160
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "m_alien_specimen_2026",
+  "title": "Alien Specimen",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142296827"
+  },
+  "last_updated": "2026-12-10"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_avengers_doomsday_2026",
+  "title": "Avengers : Doomsday",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q113244839",
+    "imdb": "tt21357150",
+    "tmdb": 1003596
+  },
+  "last_updated": "2026-12-10",
+  "release_date": "2026-12-14"
+}

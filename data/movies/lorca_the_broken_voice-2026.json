@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_lorca_the_broken_voice_2026",
+  "title": "Lorca: The Broken Voice",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141311601",
+    "imdb": "tt42055039",
+    "tmdb": 1704191
+  },
+  "last_updated": "2026-12-10",
+  "release_date": "2026-01-01",
+  "runtime_minutes": 88
+}

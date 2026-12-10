@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_bloody_beggar_2026",
+  "title": "Bloody Beggar",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130629664",
+    "imdb": "tt32259219",
+    "tmdb": 1311073
+  },
+  "last_updated": "2026-12-10"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_dune_troisieme_partie_2026",
+  "title": "Dune : Troisième partie",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q124714245",
+    "imdb": "tt31378509",
+    "tmdb": 1170608
+  },
+  "last_updated": "2026-12-10",
+  "release_date": "2026-12-02",
+  "runtime_minutes": 150
+}

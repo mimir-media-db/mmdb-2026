@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_bad_day_2026",
+  "title": "Bad Day",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136410908",
+    "imdb": "tt37593192",
+    "tmdb": 1515392
+  },
+  "last_updated": "2026-12-10",
+  "release_date": "2026-12-11"
+}

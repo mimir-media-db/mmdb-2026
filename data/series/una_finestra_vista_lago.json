@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_una_finestra_vista_lago",
+  "title": "Una finestra vista lago",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142258803",
+    "imdb": "tt36841140",
+    "tmdb": 342440
+  },
+  "last_updated": "2026-12-10",
+  "end_year": 2026,
+  "total_seasons": 1,
+  "total_episodes": 8
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_hotel_on_the_koppies_2026",
+  "title": "Hotel on the Koppies",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130616829",
+    "imdb": "tt14708802",
+    "tmdb": 818932
+  },
+  "last_updated": "2026-12-10"
+}

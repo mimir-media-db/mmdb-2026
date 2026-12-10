@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_crush_it_2026",
+  "title": "Crush It.",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142395355",
+    "imdb": "tt6637222"
+  },
+  "last_updated": "2026-12-10",
+  "release_date": "2026-01-01"
+}

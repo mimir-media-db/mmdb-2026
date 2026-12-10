@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_irelands_nazis",
+  "title": "Ireland's Nazis",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141961870",
+    "imdb": "tt1197392",
+    "tmdb": 73420
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}

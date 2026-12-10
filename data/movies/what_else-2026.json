@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_what_else_2026",
+  "title": "What Else",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142435509",
+    "imdb": "tt49175140"
+  },
+  "last_updated": "2026-12-10",
+  "release_date": "2026-10-14",
+  "runtime_minutes": 127
+}

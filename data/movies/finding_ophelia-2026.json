@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_finding_ophelia_2026",
+  "title": "Finding Ophelia",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130617207",
+    "imdb": "tt11469636",
+    "tmdb": 839772
+  },
+  "last_updated": "2026-12-10",
+  "runtime_minutes": 73
+}

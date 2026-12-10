@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "m_adkitta_2026",
+  "title": "Adkitta",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141475417",
+    "imdb": "tt45621459"
+  },
+  "last_updated": "2026-12-10"
+}

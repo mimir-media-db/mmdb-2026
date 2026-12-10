@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_die_friesenjunkies",
+  "title": "Die Friesenjunkies",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142088465",
+    "imdb": "tt39372772",
+    "tmdb": 339037
+  },
+  "last_updated": "2026-12-10",
+  "end_year": null
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_lx_2048_2026",
+  "title": "LX 2048",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130640178",
+    "imdb": "tt7400998",
+    "tmdb": 739010
+  },
+  "last_updated": "2026-12-10",
+  "runtime_minutes": 103
+}
