@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_500_miles_2026",
+  "title": "500 Miles",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130532686",
+    "imdb": "tt31216533",
+    "tmdb": 1242876
+  },
+  "last_updated": "2026-12-10"
+}
