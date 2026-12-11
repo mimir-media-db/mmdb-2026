@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_legend_of_lu_xiaofeng",
+  "title": "The Legend of Lu Xiaofeng",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q138719790",
+    "imdb": "tt41358168",
+    "tmdb": 315853
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null,
+  "total_episodes": 40
+}
