@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_theydream_2026",
+  "title": "TheyDream",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q137600042",
+    "imdb": "tt39150095",
+    "tmdb": 1596280
+  },
+  "last_updated": "2026-12-11",
+  "runtime_minutes": 89
+}
