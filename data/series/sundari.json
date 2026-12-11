@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_sundari",
+  "title": "Sundari",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q123018624",
+    "imdb": "tt15868732",
+    "tmdb": 345195
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null
+}

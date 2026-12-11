@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_hotel_grand",
+  "title": "Hotel Grand",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141622467",
+    "imdb": "tt39365019",
+    "tmdb": 345209
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null,
+  "total_episodes": 10
+}

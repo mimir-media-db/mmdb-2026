@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_big_little_things_2026",
+  "title": "Big Little Things",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141258832",
+    "imdb": "tt37301443",
+    "tmdb": 1562901
+  },
+  "last_updated": "2026-12-11",
+  "release_date": "2026-09-11"
+}

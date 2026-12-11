@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_il_mio_nemico_immaginario_2026",
+  "title": "Il mio nemico immaginario",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142463102",
+    "imdb": "tt39466117",
+    "tmdb": 1632190
+  },
+  "last_updated": "2026-12-11",
+  "release_date": "2026-12-10",
+  "runtime_minutes": 93
+}

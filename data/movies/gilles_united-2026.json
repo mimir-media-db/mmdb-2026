@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_gilles_united_2026",
+  "title": "Gilles United",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142156896",
+    "imdb": "tt51298257",
+    "tmdb": 1497691
+  },
+  "last_updated": "2026-12-11"
+}

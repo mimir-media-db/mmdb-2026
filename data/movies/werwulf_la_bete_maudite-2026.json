@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_werwulf_la_bete_maudite_2026",
+  "title": "Werwulf : La Bête Maudite",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131853471",
+    "imdb": "tt35514120",
+    "tmdb": 1421903
+  },
+  "last_updated": "2026-12-11",
+  "release_date": "2026-12-25"
+}

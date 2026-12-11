@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_excitatio",
+  "title": "Excitatio",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142309101",
+    "tmdb": 293611
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null
+}

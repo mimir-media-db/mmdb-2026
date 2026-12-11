@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_resident_evil_2026",
+  "title": "Resident Evil",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136565785",
+    "imdb": "tt35538033",
+    "tmdb": 1423191
+  },
+  "last_updated": "2026-12-11",
+  "release_date": "2026-09-15",
+  "runtime_minutes": 95
+}

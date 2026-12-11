@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_la_periodista",
+  "title": "La Periodista",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142456144",
+    "imdb": "tt50254908"
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null
+}

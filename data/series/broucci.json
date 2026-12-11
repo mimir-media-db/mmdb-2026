@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_broucci",
+  "title": "Broučci",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q96572406",
+    "imdb": "tt0939789",
+    "tmdb": 86870
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null
+}

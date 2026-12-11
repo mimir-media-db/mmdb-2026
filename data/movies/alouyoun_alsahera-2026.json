@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_alouyoun_alsahera_2026",
+  "title": "Al-Ouyoun Al-Sahera",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142448563",
+    "imdb": "tt52799905",
+    "tmdb": 1827673
+  },
+  "last_updated": "2026-12-11",
+  "release_date": "2026-12-03",
+  "runtime_minutes": 90
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_it_gets_worse",
+  "title": "It Gets Worse",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q136689588",
+    "imdb": "tt35926686",
+    "tmdb": 334470
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 6
+}

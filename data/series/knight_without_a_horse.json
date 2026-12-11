@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_knight_without_a_horse",
+  "title": "Knight Without a Horse",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q7220622",
+    "imdb": "tt0389677"
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null,
+  "total_episodes": 41
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_when_the_screaming_starts_2026",
+  "title": "When the Screaming Starts",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130695743",
+    "imdb": "tt11299422",
+    "tmdb": 853094
+  },
+  "last_updated": "2026-12-11",
+  "runtime_minutes": 88
+}

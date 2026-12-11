@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_offseason",
+  "title": "The Offseason",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q131824433",
+    "imdb": "tt31610762",
+    "tmdb": 345279
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null
+}

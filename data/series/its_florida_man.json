@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_its_florida_man",
+  "title": "It's Florida, Man",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q131366836",
+    "imdb": "tt33745056",
+    "tmdb": 273801
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null,
+  "total_seasons": 3,
+  "total_episodes": 18
+}

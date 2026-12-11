@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_la_bonne_etoile_2026",
+  "title": "La Bonne Étoile",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130044699",
+    "imdb": "tt32553661",
+    "tmdb": 1255778
+  },
+  "last_updated": "2026-12-11",
+  "release_date": "2026-09-10",
+  "runtime_minutes": 100
+}

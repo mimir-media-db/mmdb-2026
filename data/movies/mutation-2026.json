@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_mutation_2026",
+  "title": "The Mutation",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q113876103",
+    "imdb": "tt12060172",
+    "tmdb": 801583
+  },
+  "last_updated": "2026-12-11"
+}

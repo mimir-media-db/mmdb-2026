@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_art_of_the_architect",
+  "title": "The Art of The Architect",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q118903961",
+    "imdb": "tt5086416"
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null
+}
