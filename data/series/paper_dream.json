@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_paper_dream",
+  "title": "Paper Dream",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141622274",
+    "imdb": "tt46669769",
+    "tmdb": 345213
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null,
+  "total_episodes": 24
+}
