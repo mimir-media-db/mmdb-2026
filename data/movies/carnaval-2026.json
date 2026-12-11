@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_carnaval_2026",
+  "title": "Carnaval",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141805277",
+    "imdb": "tt36555259",
+    "tmdb": 1580582
+  },
+  "last_updated": "2026-12-11",
+  "release_date": "2026-11-09"
+}
