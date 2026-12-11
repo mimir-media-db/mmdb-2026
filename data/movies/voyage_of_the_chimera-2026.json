@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_voyage_of_the_chimera_2026",
+  "title": "Voyage of the Chimera",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130695004",
+    "imdb": "tt14251154",
+    "tmdb": 836720
+  },
+  "last_updated": "2026-12-11",
+  "runtime_minutes": 84
+}
