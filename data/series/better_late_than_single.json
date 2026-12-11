@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_better_late_than_single",
+  "title": "Better Late Than Single",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142443436",
+    "imdb": "tt35668156",
+    "tmdb": 288912
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null
+}
