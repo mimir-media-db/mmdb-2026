@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_love_europe_project_2026",
+  "title": "The Love Europe Project",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q104898206",
+    "imdb": "tt9861204",
+    "tmdb": 599826
+  },
+  "last_updated": "2026-12-11",
+  "runtime_minutes": 100
+}
