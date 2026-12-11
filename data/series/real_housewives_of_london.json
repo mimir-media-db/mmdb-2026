@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_real_housewives_of_london",
+  "title": "The Real Housewives of London",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q134739863",
+    "imdb": "tt34333196",
+    "tmdb": 275387
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null
+}
