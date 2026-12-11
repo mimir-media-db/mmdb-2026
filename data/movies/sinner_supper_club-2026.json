@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_sinner_supper_club_2026",
+  "title": "Sinner Supper Club",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142458924",
+    "imdb": "tt39847635",
+    "tmdb": 1533793
+  },
+  "last_updated": "2026-12-11",
+  "runtime_minutes": 71
+}
