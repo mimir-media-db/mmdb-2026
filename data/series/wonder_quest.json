@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_wonder_quest",
+  "title": "Wonder Quest",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q25344423",
+    "imdb": "tt4700892",
+    "tmdb": 306357
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null,
+  "total_seasons": 2,
+  "total_episodes": 12
+}
