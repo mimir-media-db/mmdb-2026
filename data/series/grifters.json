@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_grifters",
+  "title": "Grifters",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q140695807",
+    "imdb": "tt52075430",
+    "tmdb": 336108
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null
+}
