@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_maya",
+  "title": "Maya",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q135655764",
+    "imdb": "tt37511051",
+    "tmdb": 326977
+  },
+  "last_updated": "2026-12-11",
+  "end_year": null
+}
