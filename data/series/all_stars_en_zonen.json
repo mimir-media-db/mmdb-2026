@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_all_stars_en_zonen",
+  "title": "All Stars en Zonen",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q104533786"
+  },
+  "last_updated": "2026-12-12",
+  "end_year": null
+}

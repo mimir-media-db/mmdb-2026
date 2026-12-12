@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_last_siren",
+  "title": "LAST SIREN",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142301518",
+    "tmdb": 343722
+  },
+  "last_updated": "2026-12-12",
+  "end_year": null
+}

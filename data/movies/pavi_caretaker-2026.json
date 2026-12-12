@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_pavi_caretaker_2026",
+  "title": "Pavi Caretaker",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q125398828",
+    "imdb": "tt27369385",
+    "tmdb": 1081319
+  },
+  "last_updated": "2026-12-12",
+  "runtime_minutes": 150
+}

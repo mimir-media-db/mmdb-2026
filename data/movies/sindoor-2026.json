@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_sindoor_2026",
+  "title": "Sindoor",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q140400988",
+    "imdb": "tt8212526",
+    "tmdb": 450066
+  },
+  "last_updated": "2026-12-12"
+}

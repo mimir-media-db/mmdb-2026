@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_unusual_prosecutor",
+  "title": "The Unusual Prosecutor",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q136458186",
+    "imdb": "tt33303703",
+    "tmdb": 275631
+  },
+  "last_updated": "2026-12-12",
+  "end_year": null
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_kotigobba_3_2026",
+  "title": "Kotigobba 3",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q96386320",
+    "imdb": "tt8108186",
+    "tmdb": 678470
+  },
+  "last_updated": "2026-12-12"
+}

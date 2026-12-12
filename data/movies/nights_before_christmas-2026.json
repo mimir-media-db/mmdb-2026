@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_nights_before_christmas_2026",
+  "title": "The Nights Before Christmas",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142497021",
+    "imdb": "tt46076002"
+  },
+  "last_updated": "2026-12-12",
+  "release_date": "2026-11-14",
+  "runtime_minutes": 83
+}

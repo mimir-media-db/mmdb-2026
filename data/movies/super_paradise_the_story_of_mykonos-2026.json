@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_super_paradise_the_story_of_mykonos_2026",
+  "title": "Super Paradise: The Story of Mykonos",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141445346",
+    "imdb": "tt31193137",
+    "tmdb": 1446205
+  },
+  "last_updated": "2026-12-12",
+  "runtime_minutes": 55
+}

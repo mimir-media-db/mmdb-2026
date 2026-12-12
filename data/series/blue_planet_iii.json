@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_blue_planet_iii",
+  "title": "Blue Planet III",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q139751245",
+    "imdb": "tt40002142",
+    "tmdb": 208929
+  },
+  "last_updated": "2026-12-12",
+  "end_year": null
+}

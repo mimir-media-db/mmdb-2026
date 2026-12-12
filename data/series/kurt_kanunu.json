@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_kurt_kanunu",
+  "title": "Kurt Kanunu",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q20473560",
+    "imdb": "tt8450302",
+    "tmdb": 205058
+  },
+  "last_updated": "2026-12-12",
+  "end_year": null,
+  "total_episodes": 18
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_drishyam_the_conclusion_2026",
+  "title": "Drishyam: The Conclusion",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141475414",
+    "imdb": "tt27050858",
+    "tmdb": 1269325
+  },
+  "last_updated": "2026-12-12",
+  "release_date": "2026-10-02",
+  "runtime_minutes": 150
+}

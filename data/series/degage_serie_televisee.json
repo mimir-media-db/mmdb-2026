@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_degage_serie_televisee",
+  "title": "Dégage (série télévisée)",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142466345",
+    "imdb": "tt52863109",
+    "tmdb": 339528
+  },
+  "last_updated": "2026-12-12",
+  "end_year": null
+}

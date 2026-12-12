@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_thankamani_2026",
+  "title": "Thankamani",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q123155168",
+    "imdb": "tt26491040",
+    "tmdb": 1077696
+  },
+  "last_updated": "2026-12-12"
+}

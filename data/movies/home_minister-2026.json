@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_home_minister_2026",
+  "title": "Home Minister",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q111936603",
+    "imdb": "tt11023754",
+    "tmdb": 963074
+  },
+  "last_updated": "2026-12-12"
+}
