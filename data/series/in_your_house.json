@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_in_your_house",
+  "title": "In Your House",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q377969"
+  },
+  "last_updated": "2026-12-12",
+  "end_year": 1999
+}
