@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_thirty_days",
+  "title": "Thirty Days",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q47506229",
+    "imdb": "tt7311724",
+    "tmdb": 72208
+  },
+  "last_updated": "2026-12-12",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 30
+}
