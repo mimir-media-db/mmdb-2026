@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_thirimali_2026",
+  "title": "Thirimali",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q117705931",
+    "imdb": "tt13353370",
+    "tmdb": 931226
+  },
+  "last_updated": "2026-12-12",
+  "runtime_minutes": 136
+}
