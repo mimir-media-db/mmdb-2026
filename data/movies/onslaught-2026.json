@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_onslaught_2026",
+  "title": "Onslaught",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131451703",
+    "imdb": "tt32268691",
+    "tmdb": 1284046
+  },
+  "last_updated": "2026-12-12",
+  "release_date": "2026-09-03",
+  "runtime_minutes": 92
+}
