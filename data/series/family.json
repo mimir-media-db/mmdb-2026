@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_family",
+  "title": "Family",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141872107"
+  },
+  "last_updated": "2026-12-12",
+  "end_year": null
+}
