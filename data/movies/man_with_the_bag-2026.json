@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_man_with_the_bag_2026",
+  "title": "The Man with the Bag",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q129998561",
+    "imdb": "tt16995302",
+    "tmdb": 1137888
+  },
+  "last_updated": "2026-12-12",
+  "release_date": "2026-12-02"
+}
