@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_ol",
+  "title": "OL銭道",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q11237247",
+    "tmdb": 123283
+  },
+  "last_updated": "2026-12-12",
+  "end_year": null
+}
