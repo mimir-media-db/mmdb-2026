@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_legendaries",
+  "title": "The Legendaries",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q104596052",
+    "imdb": "tt6936670",
+    "tmdb": 83991
+  },
+  "last_updated": "2026-12-12",
+  "end_year": null
+}
