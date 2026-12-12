@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_just_picture_it_2026",
+  "title": "Just Picture It",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136391113",
+    "imdb": "tt37599356",
+    "tmdb": 1514370
+  },
+  "last_updated": "2026-12-12"
+}

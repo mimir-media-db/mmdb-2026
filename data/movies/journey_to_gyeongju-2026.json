@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_journey_to_gyeongju_2026",
+  "title": "The Journey to Gyeongju",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q129511253",
+    "imdb": "tt38814489",
+    "tmdb": 1235769
+  },
+  "last_updated": "2026-12-12",
+  "release_date": "2026-01-01"
+}
