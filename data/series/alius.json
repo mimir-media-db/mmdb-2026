@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_alius",
+  "title": "ALIUS -特定事象捜査ファイル-",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142308772",
+    "tmdb": 321689
+  },
+  "last_updated": "2026-12-12",
+  "end_year": null
+}
