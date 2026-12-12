@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_825_forest_road_2026",
+  "title": "825 Forest Road",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q133885794",
+    "imdb": "tt15173952",
+    "tmdb": 1282980
+  },
+  "last_updated": "2026-12-12",
+  "runtime_minutes": 101
+}
