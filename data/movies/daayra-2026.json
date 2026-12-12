@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_daayra_2026",
+  "title": "Daayra",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q137589958",
+    "imdb": "tt32634611",
+    "tmdb": 1215889
+  },
+  "last_updated": "2026-12-12"
+}
