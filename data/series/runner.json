@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_runner",
+  "title": "The Runner",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q67934058",
+    "imdb": "tt30422278"
+  },
+  "last_updated": "2026-12-12",
+  "end_year": null,
+  "total_episodes": 25
+}
