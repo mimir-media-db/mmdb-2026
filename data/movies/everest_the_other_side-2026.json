@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_everest_the_other_side_2026",
+  "title": "Everest: The Other Side",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q140745383",
+    "imdb": "tt38691481",
+    "tmdb": 1603262
+  },
+  "last_updated": "2026-12-12",
+  "release_date": "2026-09-03",
+  "runtime_minutes": 115
+}
