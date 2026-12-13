@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_flower_of_evil",
+  "title": "Flower of Evil",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q110885448",
+    "imdb": "tt21047992",
+    "tmdb": 156955
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null,
+  "total_episodes": 32
+}
