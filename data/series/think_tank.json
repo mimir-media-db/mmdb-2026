@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_think_tank",
+  "title": "Think Tank",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q23647165",
+    "imdb": "tt5993964"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": 2016,
+  "total_seasons": 2,
+  "total_episodes": 20
+}

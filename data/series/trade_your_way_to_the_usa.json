@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_trade_your_way_to_the_usa",
+  "title": "Trade Your Way to the USA",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q7832015"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null,
+  "total_seasons": 3,
+  "total_episodes": 30
+}
