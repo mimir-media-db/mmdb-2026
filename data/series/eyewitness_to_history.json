@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_eyewitness_to_history",
+  "title": "Eyewitness to History",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q5422885",
+    "imdb": "tt0346258",
+    "tmdb": 12370
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}
