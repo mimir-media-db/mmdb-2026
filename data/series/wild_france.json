@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_wild_france",
+  "title": "Wild France",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q11812476"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}
