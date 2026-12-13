@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_happily_ever_after",
+  "title": "Happily Ever After?",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q123735637",
+    "imdb": "tt31457018",
+    "tmdb": 246713
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}
