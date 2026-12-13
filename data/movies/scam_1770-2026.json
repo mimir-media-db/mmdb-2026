@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_scam_1770_2026",
+  "title": "Scam 1770",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q140366948",
+    "imdb": "tt27540674",
+    "tmdb": 1340954
+  },
+  "last_updated": "2026-12-13"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_super_b_2026",
+  "title": "Super B",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q113134153",
+    "imdb": "tt0326228",
+    "tmdb": 353312
+  },
+  "last_updated": "2026-12-13"
+}
