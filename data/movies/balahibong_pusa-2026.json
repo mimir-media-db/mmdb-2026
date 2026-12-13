@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_balahibong_pusa_2026",
+  "title": "Balahibong Pusa",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q117085733",
+    "imdb": "tt0291742",
+    "tmdb": 111626
+  },
+  "last_updated": "2026-12-13"
+}
