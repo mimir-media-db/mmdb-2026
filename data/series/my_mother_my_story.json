@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_my_mother_my_story",
+  "title": "My Mother, My Story",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q131056261",
+    "imdb": "tt32327526"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}
