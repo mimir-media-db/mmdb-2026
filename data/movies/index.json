@@ -187,6 +187,21 @@
     "path": "data/movies/3_weeks_after-2026.json"
   },
   {
+    "id": "m_36_2026",
+    "title": "ジャーヘッド -36時間-",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 103,
+    "path": "data/movies/36-2026.json"
+  },
+  {
+    "id": "m_4_sehat_5_sule_2026",
+    "title": "4 Sehat 5 Sule",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/4_sehat_5_sule-2026.json"
+  },
+  {
     "id": "m_40_dates_and_40_nights_2026",
     "title": "40 Dates and 40 Nights",
     "year": 2026,
@@ -289,6 +304,13 @@
     "path": "data/movies/825_forest_road-2026.json"
   },
   {
+    "id": "m_9_bulan_2026",
+    "title": "9 Bulan",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/9_bulan-2026.json"
+  },
+  {
     "id": "m_9_moons_2026",
     "title": "9 Moons",
     "year": 2026,
@@ -365,6 +387,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/aan_paavam_pollathathu-2026.json"
+  },
+  {
+    "id": "m_aanandhapuram_diaries_2026",
+    "title": "Aanandhapuram Diaries",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/aanandhapuram_diaries-2026.json"
   },
   {
     "id": "m_aanikoobijigan_2026",
@@ -589,6 +618,14 @@
     "path": "data/movies/age_of_goodbyes-2026.json"
   },
   {
+    "id": "m_agensi_rumah_tangga_2026",
+    "title": "Agensi Rumah Tangga",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 115,
+    "path": "data/movies/agensi_rumah_tangga-2026.json"
+  },
+  {
     "id": "m_agent_zeta_2026",
     "title": "Agent Zeta",
     "year": 2026,
@@ -601,6 +638,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/agitki-2026.json"
+  },
+  {
+    "id": "m_agnyathavasi_2026",
+    "title": "Agnyathavasi",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/agnyathavasi-2026.json"
   },
   {
     "id": "m_ah_beng_vs_liang_po_po_2026",
@@ -739,6 +783,14 @@
     "type": "movie",
     "runtime_minutes": 89,
     "path": "data/movies/alice_darling-2026.json"
+  },
+  {
+    "id": "m_alidu_ulidavaru_2026",
+    "title": "Alidu Ulidavaru",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 122,
+    "path": "data/movies/alidu_ulidavaru-2026.json"
   },
   {
     "id": "m_alien_intervention_2026",
@@ -1026,6 +1078,13 @@
     "path": "data/movies/america_aavi-2026.json"
   },
   {
+    "id": "m_america_america_2_2026",
+    "title": "America America 2",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/america_america_2-2026.json"
+  },
+  {
     "id": "m_american_champion_2026",
     "title": "American Champion",
     "year": 2026,
@@ -1204,6 +1263,28 @@
     "path": "data/movies/anfa_8-2026.json"
   },
   {
+    "id": "m_ang_mga_kaibigan_ni_mama_susan_2026",
+    "title": "Ang Mga Kaibigan ni Mama Susan",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 113,
+    "path": "data/movies/ang_mga_kaibigan_ni_mama_susan-2026.json"
+  },
+  {
+    "id": "m_ang_pagbabalik_ni_pedro_penduko_2026",
+    "title": "Ang Pagbabalik ni Pedro Penduko",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/ang_pagbabalik_ni_pedro_penduko-2026.json"
+  },
+  {
+    "id": "m_angel_house_2026",
+    "title": "Angel House",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/angel_house-2026.json"
+  },
+  {
     "id": "m_angele_2026",
     "title": "Angele/アンジェル",
     "year": 2026,
@@ -1233,6 +1314,13 @@
     "path": "data/movies/angikaaram-2026.json"
   },
   {
+    "id": "m_angkringan_the_series_2026",
+    "title": "Angkringan the Series",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/angkringan_the_series-2026.json"
+  },
+  {
     "id": "m_angling_dharma_2013_2026",
     "title": "Angling Dharma (2013)",
     "year": 2026,
@@ -1245,6 +1333,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/animals-2026.json"
+  },
+  {
+    "id": "m_anjaam_vedham_2026",
+    "title": "Anjaam Vedham",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/anjaam_vedham-2026.json"
   },
   {
     "id": "m_anna_et_les_enfants_2026",
@@ -1529,6 +1624,14 @@
     "path": "data/movies/arru-2026.json"
   },
   {
+    "id": "m_art_of_seducing_god_2026",
+    "title": "The Art of Seducing God",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 115,
+    "path": "data/movies/art_of_seducing_god-2026.json"
+  },
+  {
     "id": "m_art_patron_2026",
     "title": "The Art Patron",
     "year": 2026,
@@ -1576,6 +1679,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/asha-2026.json"
+  },
+  {
+    "id": "m_ashakal_aayiram_2026",
+    "title": "Ashakal Aayiram",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/ashakal_aayiram-2026.json"
   },
   {
     "id": "m_ashantham_2026",
@@ -1775,6 +1885,14 @@
     "path": "data/movies/autokraten-2026.json"
   },
   {
+    "id": "m_autopsy_dead_body_can_talk_2026",
+    "title": "Autopsy: Dead Body Can Talk",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 112,
+    "path": "data/movies/autopsy_dead_body_can_talk-2026.json"
+  },
+  {
     "id": "m_av_lima_2026",
     "title": "Av. Lima",
     "year": 2026,
@@ -1908,6 +2026,14 @@
     "path": "data/movies/babita_singh_reporting-2026.json"
   },
   {
+    "id": "m_baby_udon_2026",
+    "title": "Baby Udon",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 115,
+    "path": "data/movies/baby_udon-2026.json"
+  },
+  {
     "id": "m_babylon_sisters_2026",
     "title": "Babylon Sisters",
     "year": 2026,
@@ -1921,6 +2047,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/babymother-2026.json"
+  },
+  {
+    "id": "m_back_and_forth_ninas_world_2026",
+    "title": "Back and forth Nina's World",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/back_and_forth_ninas_world-2026.json"
   },
   {
     "id": "m_back_in_black_2026",
@@ -2070,6 +2203,13 @@
     "path": "data/movies/bagarre-2026.json"
   },
   {
+    "id": "m_balahibong_pusa_2026",
+    "title": "Balahibong Pusa",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/balahibong_pusa-2026.json"
+  },
+  {
     "id": "m_balandrau_where_the_fierce_wind_blew_2026",
     "title": "Balandrau, Where the Fierce Wind Blew",
     "year": 2026,
@@ -2117,6 +2257,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/balls_up-2026.json"
+  },
+  {
+    "id": "m_bam_bam_the_sister_nancy_story_2026",
+    "title": "Bam Bam: The Sister Nancy Story",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/bam_bam_the_sister_nancy_story-2026.json"
   },
   {
     "id": "m_band_together_2026",
@@ -2592,6 +2739,13 @@
     "path": "data/movies/beware_boiuna-2026.json"
   },
   {
+    "id": "m_beyond_creator_indonesian_youtubers_2026",
+    "title": "Beyond Creator Indonesian Youtubers",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/beyond_creator_indonesian_youtubers-2026.json"
+  },
+  {
     "id": "m_beyond_justice_2026",
     "title": "Beyond Justice",
     "year": 2026,
@@ -2779,6 +2933,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/bini_sutor_taan-2026.json"
+  },
+  {
+    "id": "m_bintang_surabaja_1951_2026",
+    "title": "Bintang Surabaja 1951",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/bintang_surabaja_1951-2026.json"
   },
   {
     "id": "m_biografia_de_jorge_luis_borges_2026",
@@ -4434,6 +4595,13 @@
     "path": "data/movies/cine_teatro_san_vicente-2026.json"
   },
   {
+    "id": "m_cinta_di_dalam_perjodohan_2026",
+    "title": "Cinta di dalam Perjodohan",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/cinta_di_dalam_perjodohan-2026.json"
+  },
+  {
     "id": "m_circle_of_liars_2026",
     "title": "The Circle of Liars",
     "year": 2026,
@@ -4706,6 +4874,13 @@
     "path": "data/movies/comete-2026.json"
   },
   {
+    "id": "m_coming_home_2026",
+    "title": "Coming Home",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/coming_home-2026.json"
+  },
+  {
     "id": "m_comme_des_reines_2026",
     "title": "Comme des reines",
     "year": 2026,
@@ -4805,6 +4980,13 @@
     "type": "movie",
     "runtime_minutes": 112,
     "path": "data/movies/connemara-2026.json"
+  },
+  {
+    "id": "m_conqueror_of_hearts_2026",
+    "title": "Conqueror of hearts",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/conqueror_of_hearts-2026.json"
   },
   {
     "id": "m_conrad_crab_idiotic_gems_2026",
@@ -4950,6 +5132,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/count-2026.json"
+  },
+  {
+    "id": "m_count_of_monte_cristo_2026",
+    "title": "The Count of Monte Cristo",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/count_of_monte_cristo-2026.json"
   },
   {
     "id": "m_coup_de_circuit_2026",
@@ -5292,6 +5481,28 @@
     "type": "movie",
     "runtime_minutes": 106,
     "path": "data/movies/damaged_care-2026.json"
+  },
+  {
+    "id": "m_dan_bandung_2026",
+    "title": "Dan Bandung",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 120,
+    "path": "data/movies/dan_bandung-2026.json"
+  },
+  {
+    "id": "m_dan_bungabunga_berguguran_2026",
+    "title": "Dan Bunga-bunga Berguguran",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/dan_bungabunga_berguguran-2026.json"
+  },
+  {
+    "id": "m_dance_of_the_damned_2026",
+    "title": "Dance of the Damned",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/dance_of_the_damned-2026.json"
   },
   {
     "id": "m_dancer_2026",
@@ -5899,6 +6110,13 @@
     "type": "movie",
     "runtime_minutes": 109,
     "path": "data/movies/detective_conan_fallen_angel_of_the_highway-2026.json"
+  },
+  {
+    "id": "m_detective_soleh_2026",
+    "title": "Detective Soleh",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/detective_soleh-2026.json"
   },
   {
     "id": "m_detective_teekshana_2026",
@@ -6902,6 +7120,14 @@
     "path": "data/movies/eagles_of_the_republic-2026.json"
   },
   {
+    "id": "m_earth_song_2026",
+    "title": "Earth Song",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 118,
+    "path": "data/movies/earth_song-2026.json"
+  },
+  {
     "id": "m_earth_wind_fire_to_be_celestial_vs_thats_the_weight_of_the_world_2026",
     "title": "Earth, Wind & Fire (To Be Celestial vs That's the Weight of the World)",
     "year": 2026,
@@ -7016,6 +7242,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/edward_said_between_worlds-2026.json"
+  },
+  {
+    "id": "m_ee_sambhashane_2026",
+    "title": "Ee Sambhashane",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/ee_sambhashane-2026.json"
   },
   {
     "id": "m_eetha_2026",
@@ -7843,6 +8076,13 @@
     "path": "data/movies/faith-2026.json"
   },
   {
+    "id": "m_fakkad_film_2026",
+    "title": "Fakkad (film)",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/fakkad_film-2026.json"
+  },
+  {
     "id": "m_fall_of_sir_douglas_weatherford_2026",
     "title": "The Fall of Sir Douglas Weatherford",
     "year": 2026,
@@ -7871,6 +8111,13 @@
     "type": "movie",
     "runtime_minutes": 106,
     "path": "data/movies/familiar-2026.json"
+  },
+  {
+    "id": "m_familiar_strangers_2026",
+    "title": "Familiar Strangers",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/familiar_strangers-2026.json"
   },
   {
     "id": "m_families_stone_2026",
@@ -8007,6 +8254,13 @@
     "path": "data/movies/fathers_house-2026.json"
   },
   {
+    "id": "m_fatima_buen_story_2026",
+    "title": "The Fatima Buen Story",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/fatima_buen_story-2026.json"
+  },
+  {
     "id": "m_fck_valentines_day_2026",
     "title": "F*ck Valentine's Day",
     "year": 2026,
@@ -8108,6 +8362,13 @@
     "type": "movie",
     "runtime_minutes": 83,
     "path": "data/movies/filmfarsi-2026.json"
+  },
+  {
+    "id": "m_filosofi_teras_2026",
+    "title": "Filosofi Teras",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/filosofi_teras-2026.json"
   },
   {
     "id": "m_fils_de_personne_2026",
@@ -8213,6 +8474,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/fire_within_you-2026.json"
+  },
+  {
+    "id": "m_firefly_2026",
+    "title": "Firefly",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/firefly-2026.json"
   },
   {
     "id": "m_firenzeflorence_knockin_on_you_2026",
@@ -8885,6 +9153,14 @@
     "path": "data/movies/gallopin_through-2026.json"
   },
   {
+    "id": "m_gambler_2026",
+    "title": "The Gambler",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 121,
+    "path": "data/movies/gambler-2026.json"
+  },
+  {
     "id": "m_gambling_ship_2026",
     "title": "Gambling Ship",
     "year": 2026,
@@ -8934,6 +9210,13 @@
     "path": "data/movies/gates-2026.json"
   },
   {
+    "id": "m_gatha_vaibhava_2026",
+    "title": "Gatha Vaibhava",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/gatha_vaibhava-2026.json"
+  },
+  {
     "id": "m_gator_face_2026",
     "title": "Gator Face",
     "year": 2026,
@@ -8970,11 +9253,33 @@
     "path": "data/movies/gdzie_woda_czysta_i_trawa_zielona-2026.json"
   },
   {
+    "id": "m_gelora_magnumentary_saparua_2026",
+    "title": "Gelora Magnumentary: Saparua",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/gelora_magnumentary_saparua-2026.json"
+  },
+  {
     "id": "m_gema_galgani_2026",
     "title": "Gema Galgani",
     "year": 2026,
     "type": "movie",
     "path": "data/movies/gema_galgani-2026.json"
+  },
+  {
+    "id": "m_general_mayhem_the_killing_of_brigadier_j_2026",
+    "title": "General Mayhem: The Killing of Brigadier J",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 89,
+    "path": "data/movies/general_mayhem_the_killing_of_brigadier_j-2026.json"
+  },
+  {
+    "id": "m_generasi_kocak_90an_vs_komika_2026",
+    "title": "Generasi Kocak: 90an vs Komika",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/generasi_kocak_90an_vs_komika-2026.json"
   },
   {
     "id": "m_genius_within_the_inner_life_of_glenn_gould_2026",
@@ -9027,6 +9332,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/gerard_philipe_le_dernier_hiver_du_cid-2026.json"
+  },
+  {
+    "id": "m_gerhana_bulan_merah_sinetron_2026",
+    "title": "Gerhana Bulan Merah (sinetron)",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/gerhana_bulan_merah_sinetron-2026.json"
   },
   {
     "id": "m_gerta_schnirch_2026",
@@ -9219,6 +9531,13 @@
     "path": "data/movies/girl_in_the_night-2026.json"
   },
   {
+    "id": "m_girl_on_wheels_2026",
+    "title": "Girl On Wheels",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/girl_on_wheels-2026.json"
+  },
+  {
     "id": "m_girl_unknown_2026",
     "title": "A Girl Unknown",
     "year": 2026,
@@ -9349,6 +9668,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/golden_cut_42_children_of_kozara-2026.json"
+  },
+  {
+    "id": "m_golden_frames_in_the_closet_2026",
+    "title": "Golden Frames in the Closet",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/golden_frames_in_the_closet-2026.json"
   },
   {
     "id": "m_golem_2026",
@@ -9728,6 +10054,13 @@
     "path": "data/movies/hadestown_the_musical-2026.json"
   },
   {
+    "id": "m_hai_guys_balik_lagi_sama_gue_tuhan_2026",
+    "title": "Hai Guys Balik Lagi sama Gue, Tuhan!",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/hai_guys_balik_lagi_sama_gue_tuhan-2026.json"
+  },
+  {
     "id": "m_hail_mary_2026",
     "title": "Hail Mary",
     "year": 2026,
@@ -9755,6 +10088,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/halal_love_story-2026.json"
+  },
+  {
+    "id": "m_halik_ng_vampira_2026",
+    "title": "Halik ng Vampira",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/halik_ng_vampira-2026.json"
   },
   {
     "id": "m_halima_2026",
@@ -9843,6 +10183,14 @@
     "type": "movie",
     "runtime_minutes": 109,
     "path": "data/movies/hard_problem-2026.json"
+  },
+  {
+    "id": "m_harusnya_horror_2026",
+    "title": "Harusnya Horror",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 106,
+    "path": "data/movies/harusnya_horror-2026.json"
   },
   {
     "id": "m_harvest_2026",
@@ -10759,6 +11107,21 @@
     "path": "data/movies/huw_edwards_guilty-2026.json"
   },
   {
+    "id": "m_huwag_kang_titingin_2026",
+    "title": "Huwag Kang Titingin",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/huwag_kang_titingin-2026.json"
+  },
+  {
+    "id": "m_huwag_mong_buhayin_ang_bangkay_2026",
+    "title": "Huwag Mong Buhayin Ang Bangkay",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 119,
+    "path": "data/movies/huwag_mong_buhayin_ang_bangkay-2026.json"
+  },
+  {
     "id": "m_hybe_cheering_party_2026",
     "title": "Hybe Cheering Party",
     "year": 2026,
@@ -10970,6 +11333,20 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/i_wont_die_for_love-2026.json"
+  },
+  {
+    "id": "m_ibu_bagaimana_aku_tanpamu_2026",
+    "title": "Ibu, Bagaimana Aku Tanpamu?",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/ibu_bagaimana_aku_tanpamu-2026.json"
+  },
+  {
+    "id": "m_ibu_bumi_2026",
+    "title": "Ibu Bumi",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/ibu_bumi-2026.json"
   },
   {
     "id": "m_ice_cream_man_2026",
@@ -11199,6 +11576,13 @@
     "path": "data/movies/illusione-2026.json"
   },
   {
+    "id": "m_im_not_an_illegitimate_child_2026",
+    "title": "I'm not an illegitimate child",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/im_not_an_illegitimate_child-2026.json"
+  },
+  {
     "id": "m_im_not_gangster_2026",
     "title": "I'm Not Gangster",
     "year": 2026,
@@ -11304,6 +11688,14 @@
     "type": "movie",
     "runtime_minutes": 99,
     "path": "data/movies/in_cold_light-2026.json"
+  },
+  {
+    "id": "m_in_his_mothers_eyes_2026",
+    "title": "In His Mother's Eyes",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 107,
+    "path": "data/movies/in_his_mothers_eyes-2026.json"
   },
   {
     "id": "m_in_my_fathers_room_2026",
@@ -11889,6 +12281,13 @@
     "path": "data/movies/jodoh_wasiat_bapak_2-2026.json"
   },
   {
+    "id": "m_joe_robot_kopi_2026",
+    "title": "Joe & Robot Kopi",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/joe_robot_kopi-2026.json"
+  },
+  {
     "id": "m_joe_speedboot_2026",
     "title": "Joe Speedboot",
     "year": 2026,
@@ -11940,6 +12339,13 @@
     "path": "data/movies/jolsobi-2026.json"
   },
   {
+    "id": "m_jomblo_the_series_2026",
+    "title": "Jomblo the Series",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/jomblo_the_series-2026.json"
+  },
+  {
     "id": "m_josephine_2026",
     "title": "Josephine",
     "year": 2026,
@@ -11953,6 +12359,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/journey_of_heroes-2026.json"
+  },
+  {
+    "id": "m_journey_to_greatness_2026",
+    "title": "A Journey to Greatness",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/journey_to_greatness-2026.json"
   },
   {
     "id": "m_journey_to_gyeongju_2026",
@@ -11999,6 +12412,13 @@
     "path": "data/movies/juana_movie_from_2025-2026.json"
   },
   {
+    "id": "m_juara_the_series_2026",
+    "title": "Juara the Series",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/juara_the_series-2026.json"
+  },
+  {
     "id": "m_judas_gospel_2026",
     "title": "Judas' Gospel",
     "year": 2026,
@@ -12041,6 +12461,13 @@
     "type": "movie",
     "runtime_minutes": 90,
     "path": "data/movies/junkies_of_dreaming-2026.json"
+  },
+  {
+    "id": "m_jurus_halilintar_2026",
+    "title": "Jurus Halilintar",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/jurus_halilintar-2026.json"
   },
   {
     "id": "m_jusquau_bout_2026",
@@ -12098,6 +12525,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/kaamelott_deuxieme_volet_partie_2-2026.json"
+  },
+  {
+    "id": "m_kaarni_2026",
+    "title": "Kaarni",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/kaarni-2026.json"
   },
   {
     "id": "m_kaathu_vaakula_rendu_kaadhal_2026",
@@ -12277,6 +12711,13 @@
     "path": "data/movies/kata_hati-2026.json"
   },
   {
+    "id": "m_katabi_koy_mamaw_2026",
+    "title": "Katabi Ko'y Mamaw",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/katabi_koy_mamaw-2026.json"
+  },
+  {
     "id": "m_kathanar_the_wild_sorcerer_2026",
     "title": "Kathanar: The Wild Sorcerer",
     "year": 2026,
@@ -12332,6 +12773,27 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/keep_quiet_and_forgive-2026.json"
+  },
+  {
+    "id": "m_kejebak_kawin_2026",
+    "title": "Kejebak Kawin",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/kejebak_kawin-2026.json"
+  },
+  {
+    "id": "m_keluarga_slamet_2026",
+    "title": "Keluarga Slamet",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/keluarga_slamet-2026.json"
+  },
+  {
+    "id": "m_kempiruve_2026",
+    "title": "Kempiruve",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/kempiruve-2026.json"
   },
   {
     "id": "m_kencho_no_hoshi_2026",
@@ -13719,6 +14181,14 @@
     "path": "data/movies/letrangere-2026.json"
   },
   {
+    "id": "m_letter_to_my_youth_2026",
+    "title": "A Letter to My Youth",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 135,
+    "path": "data/movies/letter_to_my_youth-2026.json"
+  },
+  {
     "id": "m_letters_from_the_silenced_country_2026",
     "title": "Letters from the Silenced Country",
     "year": 2026,
@@ -14239,6 +14709,13 @@
     "path": "data/movies/love_is-2026.json"
   },
   {
+    "id": "m_love_is_a_gift_2026",
+    "title": "Love Is A Gift",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/love_is_a_gift-2026.json"
+  },
+  {
     "id": "m_love_is_the_monster_2026",
     "title": "Love Is the Monster",
     "year": 2026,
@@ -14361,6 +14838,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/lovebox-2026.json"
+  },
+  {
+    "id": "m_loved_one_2026",
+    "title": "The Loved One",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/loved_one-2026.json"
   },
   {
     "id": "m_lover_not_a_fighter_2026",
@@ -14628,6 +15112,13 @@
     "path": "data/movies/magazine-2026.json"
   },
   {
+    "id": "m_magdaleno_orbos_sa_kuko_ng_mga_lawin_2026",
+    "title": "Magdaleno Orbos: Sa Kuko ng Mga Lawin",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/magdaleno_orbos_sa_kuko_ng_mga_lawin-2026.json"
+  },
+  {
     "id": "m_magic_2026",
     "title": "Magic",
     "year": 2026,
@@ -14649,6 +15140,13 @@
     "path": "data/movies/magic_hour-2026.json"
   },
   {
+    "id": "m_magic_kombat_2026",
+    "title": "Magic Kombat",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/magic_kombat-2026.json"
+  },
+  {
     "id": "m_magic_pen_2026",
     "title": "Magic Pen",
     "year": 2026,
@@ -14656,11 +15154,25 @@
     "path": "data/movies/magic_pen-2026.json"
   },
   {
+    "id": "m_magic_tasbih_2026",
+    "title": "Magic Tasbih",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/magic_tasbih-2026.json"
+  },
+  {
     "id": "m_mago_de_oz_la_pelicula_2026",
     "title": "Mago de Oz: La película",
     "year": 2026,
     "type": "movie",
     "path": "data/movies/mago_de_oz_la_pelicula-2026.json"
+  },
+  {
+    "id": "m_mahjong_nights_2026",
+    "title": "Mahjong Nights",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/mahjong_nights-2026.json"
   },
   {
     "id": "m_mai_scherzare_con_le_stelle_2026",
@@ -14872,6 +15384,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/mandela-2026.json"
+  },
+  {
+    "id": "m_mango_pachcha_2026",
+    "title": "Mango Pachcha",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/mango_pachcha-2026.json"
   },
   {
     "id": "m_manhattan_by_numbers_2026",
@@ -15348,6 +15867,13 @@
     "path": "data/movies/meltdown-2026.json"
   },
   {
+    "id": "m_memburu_pemangsa_2026",
+    "title": "Memburu Pemangsa",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/memburu_pemangsa-2026.json"
+  },
+  {
     "id": "m_memorial_2026",
     "title": "Memorial",
     "year": 2026,
@@ -15395,6 +15921,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/mera_naam_shaji-2026.json"
+  },
+  {
+    "id": "m_meratap_hati_2026",
+    "title": "Meratap Hati",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/meratap_hati-2026.json"
   },
   {
     "id": "m_mercy_2026",
@@ -15529,6 +16062,13 @@
     "path": "data/movies/mike_nick_nick_alice-2026.json"
   },
   {
+    "id": "m_mikka_bannada_hakki_2026",
+    "title": "Mikka Bannada Hakki",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/mikka_bannada_hakki-2026.json"
+  },
+  {
     "id": "m_militantropos_2026",
     "title": "Militantropos",
     "year": 2026,
@@ -15556,6 +16096,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/minotaur-2026.json"
+  },
+  {
+    "id": "m_minsan_lang_kitang_iibigin_2026",
+    "title": "Minsan Lang Kitang Iibigin",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/minsan_lang_kitang_iibigin-2026.json"
   },
   {
     "id": "m_mionga_ki_obo_2026",
@@ -15636,6 +16183,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/miserable_mother-2026.json"
+  },
+  {
+    "id": "m_miss_blackout_2026",
+    "title": "Miss Blackout",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/miss_blackout-2026.json"
   },
   {
     "id": "m_miss_mermaid_2026",
@@ -16173,6 +16727,14 @@
     "path": "data/movies/mrs_lama-2026.json"
   },
   {
+    "id": "m_multiverse_the_13th_step_2026",
+    "title": "Multiverse: The 13th Step",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 110,
+    "path": "data/movies/multiverse_the_13th_step-2026.json"
+  },
+  {
     "id": "m_mum_im_alien_pregnant_2026",
     "title": "Mum, I’m Alien Pregnant",
     "year": 2026,
@@ -16340,6 +16902,13 @@
     "path": "data/movies/my_dearest_assassin-2026.json"
   },
   {
+    "id": "m_my_dream_comes_true_2026",
+    "title": "My Dream Comes True",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/my_dream_comes_true-2026.json"
+  },
+  {
     "id": "m_my_fathers_scent_2026",
     "title": "My Father's Scent",
     "year": 2026,
@@ -16391,6 +16960,13 @@
     "path": "data/movies/my_momma_and_her_clients_state_that_i_am_a_tender_cute_stylish_and_fashionable_artist-2026.json"
   },
   {
+    "id": "m_my_mother_2026",
+    "title": "My Mother",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/my_mother-2026.json"
+  },
+  {
     "id": "m_my_name_2026",
     "title": "My Name",
     "year": 2026,
@@ -16425,6 +17001,13 @@
     "type": "movie",
     "runtime_minutes": 96,
     "path": "data/movies/my_stupid_boss_2-2026.json"
+  },
+  {
+    "id": "m_my_sweet_rt_2026",
+    "title": "My Sweet RT",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/my_sweet_rt-2026.json"
   },
   {
     "id": "m_my_turn_2026",
@@ -17739,6 +18322,14 @@
     "path": "data/movies/one_minute_to_midnight-2026.json"
   },
   {
+    "id": "m_one_more_shot_2026",
+    "title": "One More Shot",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 88,
+    "path": "data/movies/one_more_shot-2026.json"
+  },
+  {
     "id": "m_one_night_in_tantura_2026",
     "title": "One Night in Tantura",
     "year": 2026,
@@ -17935,6 +18526,13 @@
     "path": "data/movies/orphan_2018_film-2026.json"
   },
   {
+    "id": "m_oru_durooha_saahacharyathil_2026",
+    "title": "Oru Durooha Saahacharyathil",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/oru_durooha_saahacharyathil-2026.json"
+  },
+  {
     "id": "m_oscar_shaw_2026",
     "title": "Oscar Shaw",
     "year": 2026,
@@ -18066,6 +18664,14 @@
     "path": "data/movies/over_your_dead_body-2026.json"
   },
   {
+    "id": "m_p77_2026",
+    "title": "P77",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 103,
+    "path": "data/movies/p77-2026.json"
+  },
+  {
     "id": "m_paach_futacha_bachchan_2026",
     "title": "Paach Futacha Bachchan",
     "year": 2026,
@@ -18158,6 +18764,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/pani_vizhum_iravu-2026.json"
+  },
+  {
+    "id": "m_panji_laras_2026",
+    "title": "Panji Laras",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/panji_laras-2026.json"
   },
   {
     "id": "m_pankaja_2026",
@@ -18455,6 +19068,13 @@
     "type": "movie",
     "runtime_minutes": 100,
     "path": "data/movies/penitenziario_femminile-2026.json"
+  },
+  {
+    "id": "m_pennu_case_2026",
+    "title": "Pennu Case",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/pennu_case-2026.json"
   },
   {
     "id": "m_people_we_meet_on_vacation_2026",
@@ -19600,6 +20220,20 @@
     "path": "data/movies/ramones_raw-2026.json"
   },
   {
+    "id": "m_rani_raja_2026",
+    "title": "Rani Raja",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/rani_raja-2026.json"
+  },
+  {
+    "id": "m_rasuk_3_2026",
+    "title": "Rasuk 3",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/rasuk_3-2026.json"
+  },
+  {
     "id": "m_rays_and_shadows_2026",
     "title": "The Rays and Shadows",
     "year": 2026,
@@ -20320,6 +20954,13 @@
     "path": "data/movies/roya-2026.json"
   },
   {
+    "id": "m_rubberman_2026",
+    "title": "Rubberman",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/rubberman-2026.json"
+  },
+  {
     "id": "m_rudransh_2026",
     "title": "Rudransh",
     "year": 2026,
@@ -20523,6 +21164,13 @@
     "path": "data/movies/samurai_and_the_prisoner-2026.json"
   },
   {
+    "id": "m_sana_dalawa_ang_puso_ko_2026",
+    "title": "Sana Dalawa ang Puso Ko",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/sana_dalawa_ang_puso_ko-2026.json"
+  },
+  {
     "id": "m_sandeh_2026",
     "title": "Sandeh",
     "year": 2026,
@@ -20678,6 +21326,13 @@
     "path": "data/movies/sawyer_avenue_sunday_afternoon-2026.json"
   },
   {
+    "id": "m_scam_1770_2026",
+    "title": "Scam 1770",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/scam_1770-2026.json"
+  },
+  {
     "id": "m_scammer_2026",
     "title": "Scammer",
     "year": 2026,
@@ -20793,6 +21448,13 @@
     "path": "data/movies/scream_7-2026.json"
   },
   {
+    "id": "m_sctv_the_greatest_show_youve_never_heard_of_2026",
+    "title": "SCTV: The Greatest Show You've Never Heard Of",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/sctv_the_greatest_show_youve_never_heard_of-2026.json"
+  },
+  {
     "id": "m_scuola_di_seduzione_2026",
     "title": "Scuola di seduzione",
     "year": 2026,
@@ -20822,6 +21484,14 @@
     "path": "data/movies/se_domani_non_torno-2026.json"
   },
   {
+    "id": "m_sea_speaks_his_name_2026",
+    "title": "The Sea Speaks His Name",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 135,
+    "path": "data/movies/sea_speaks_his_name-2026.json"
+  },
+  {
     "id": "m_season_of_the_witch_2026",
     "title": "Season of the Witch",
     "year": 2026,
@@ -20836,6 +21506,13 @@
     "type": "movie",
     "runtime_minutes": 103,
     "path": "data/movies/sebelum_dijemput_nenek-2026.json"
+  },
+  {
+    "id": "m_second_case_of_seetharam_2026",
+    "title": "Second Case of Seetharam",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/second_case_of_seetharam-2026.json"
   },
   {
     "id": "m_second_life_2026",
@@ -21787,6 +22464,13 @@
     "path": "data/movies/someones_daughter-2026.json"
   },
   {
+    "id": "m_someones_wife_in_the_boat_of_someones_husband_2026",
+    "title": "Someone's Wife in the Boat of Someone's Husband",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/someones_wife_in_the_boat_of_someones_husband-2026.json"
+  },
+  {
     "id": "m_something_real_2026",
     "title": "Something Real",
     "year": 2026,
@@ -22155,6 +22839,13 @@
     "path": "data/movies/sr-2026.json"
   },
   {
+    "id": "m_srintil_mencari_cinta_2026",
+    "title": "Srintil Mencari Cinta",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/srintil_mencari_cinta-2026.json"
+  },
+  {
     "id": "m_stallion_y_la_bola_de_cristal_2026",
     "title": "Stallion y la bola de cristal",
     "year": 2026,
@@ -22507,6 +23198,13 @@
     "path": "data/movies/suitors-2026.json"
   },
   {
+    "id": "m_sultan_aji_sinetron_2026",
+    "title": "Sultan Aji (sinetron)",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/sultan_aji_sinetron-2026.json"
+  },
+  {
     "id": "m_summer_drift_2026",
     "title": "Summer drift",
     "year": 2026,
@@ -22600,6 +23298,13 @@
     "type": "movie",
     "runtime_minutes": 106,
     "path": "data/movies/sunny_dancer-2026.json"
+  },
+  {
+    "id": "m_super_b_2026",
+    "title": "Super B",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/super_b-2026.json"
   },
   {
     "id": "m_super_papa_2026",
@@ -22710,6 +23415,13 @@
     "type": "movie",
     "runtime_minutes": 100,
     "path": "data/movies/svihaci-2026.json"
+  },
+  {
+    "id": "m_swapna_mantapa_2026",
+    "title": "Swapna Mantapa",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/swapna_mantapa-2026.json"
   },
   {
     "id": "m_swapna_sundari_2026",
@@ -23264,6 +23976,13 @@
     "type": "movie",
     "runtime_minutes": 102,
     "path": "data/movies/this_is_not_a_test-2026.json"
+  },
+  {
+    "id": "m_this_is_paris_2026",
+    "title": "This Is Paris",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/this_is_paris-2026.json"
   },
   {
     "id": "m_this_is_the_goat_2026",
@@ -23968,6 +24687,13 @@
     "path": "data/movies/twin_stars-2026.json"
   },
   {
+    "id": "m_twins_5_2026",
+    "title": "Twins 5",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/twins_5-2026.json"
+  },
+  {
     "id": "m_twisted_2026",
     "title": "Twisted",
     "year": 2026,
@@ -24054,6 +24780,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/ugly_duckling_ms_maeng-2026.json"
+  },
+  {
+    "id": "m_ugly_stupid_love_2026",
+    "title": "Ugly Stupid Love",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/ugly_stupid_love-2026.json"
   },
   {
     "id": "m_ulta_2026",
@@ -24306,6 +25039,14 @@
     "type": "movie",
     "runtime_minutes": 123,
     "path": "data/movies/unidentified-2026.json"
+  },
+  {
+    "id": "m_uninvited_2026",
+    "title": "Uninvited",
+    "year": 2026,
+    "type": "movie",
+    "runtime_minutes": 93,
+    "path": "data/movies/uninvited-2026.json"
   },
   {
     "id": "m_union_county_2026",
@@ -24699,6 +25440,13 @@
     "path": "data/movies/viendra_la_revolution-2026.json"
   },
   {
+    "id": "m_vijayanand_2026",
+    "title": "Vijayanand",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/vijayanand-2026.json"
+  },
+  {
     "id": "m_vijaynagarer_hirey_2026",
     "title": "Vijaynagar'er Hirey",
     "year": 2026,
@@ -24806,6 +25554,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/viprobuvalnij_termin-2026.json"
+  },
+  {
+    "id": "m_viqueens_2026",
+    "title": "Viqueens",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/viqueens-2026.json"
   },
   {
     "id": "m_virgin_of_pessac_2026",
@@ -25265,6 +26020,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/were_nothing_at_all-2026.json"
+  },
+  {
+    "id": "m_werewolf_boy_2026",
+    "title": "A Werewolf Boy",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/werewolf_boy-2026.json"
   },
   {
     "id": "m_werewolf_castle_2026",
@@ -26050,6 +26812,13 @@
     "path": "data/movies/y_despues_la_lluvia-2026.json"
   },
   {
+    "id": "m_yaana_2026",
+    "title": "Yaana",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/yaana-2026.json"
+  },
+  {
     "id": "m_yakushimas_illusion_2026",
     "title": "Yakushima's Illusion",
     "year": 2026,
@@ -26135,6 +26904,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/yolki_10-2026.json"
+  },
+  {
+    "id": "m_yolki_11_2026",
+    "title": "Yolki 11",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/yolki_11-2026.json"
   },
   {
     "id": "m_you_are_the_film_2026",
@@ -26254,6 +27030,13 @@
     "year": 2026,
     "type": "movie",
     "path": "data/movies/zero_a_d_the_birth_of_christ-2026.json"
+  },
+  {
+    "id": "m_zero_ad_the_birth_of_christ_2026",
+    "title": "Zero A.D.: The Birth of Christ",
+    "year": 2026,
+    "type": "movie",
+    "path": "data/movies/zero_ad_the_birth_of_christ-2026.json"
   },
   {
     "id": "m_zero_to_8848_2026",
