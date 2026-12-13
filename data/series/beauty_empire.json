@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_beauty_empire",
+  "title": "Beauty Empire",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q134607698",
+    "imdb": "tt36608734",
+    "tmdb": 289434
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

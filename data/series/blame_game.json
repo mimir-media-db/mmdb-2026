@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_blame_game",
+  "title": "The Blame Game",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q7718542",
+    "imdb": "tt0244432",
+    "tmdb": 20332
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}
