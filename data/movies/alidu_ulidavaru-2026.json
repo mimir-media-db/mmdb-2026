@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_alidu_ulidavaru_2026",
+  "title": "Alidu Ulidavaru",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q134311030",
+    "imdb": "tt11344598",
+    "tmdb": 654884
+  },
+  "last_updated": "2026-12-13",
+  "runtime_minutes": 122
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_ang_mga_kaibigan_ni_mama_susan_2026",
+  "title": "Ang Mga Kaibigan ni Mama Susan",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q122703567",
+    "imdb": "tt27510021",
+    "tmdb": 673836
+  },
+  "last_updated": "2026-12-13",
+  "runtime_minutes": 113
+}

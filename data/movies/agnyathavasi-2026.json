@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_agnyathavasi_2026",
+  "title": "Agnyathavasi",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q134285393",
+    "imdb": "tt27470862",
+    "tmdb": 1454376
+  },
+  "last_updated": "2026-12-13"
+}
