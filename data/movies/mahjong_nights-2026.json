@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_mahjong_nights_2026",
+  "title": "Mahjong Nights",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q138024666",
+    "imdb": "tt16088674",
+    "tmdb": 873492
+  },
+  "last_updated": "2026-12-13"
+}
