@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_duel",
+  "title": "Duel",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q5312154",
+    "imdb": "tt1555869",
+    "tmdb": 14557
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 12
+}

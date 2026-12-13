@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_dressage_to_win",
+  "title": "Dressage To Win",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q5307061",
+    "tmdb": 32512
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 9
+}

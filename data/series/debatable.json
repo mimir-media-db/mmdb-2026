@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_debatable",
+  "title": "Debatable",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q26962994",
+    "imdb": "tt8326518"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 25
+}

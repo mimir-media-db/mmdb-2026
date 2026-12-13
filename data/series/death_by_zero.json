@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_death_by_zero",
+  "title": "Death By Zero",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q56272514",
+    "imdb": "tt31563317"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

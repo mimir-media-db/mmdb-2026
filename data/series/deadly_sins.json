@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_deadly_sins",
+  "title": "Deadly Sins",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q136458188",
+    "tmdb": 276239
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null,
+  "total_episodes": 25
+}

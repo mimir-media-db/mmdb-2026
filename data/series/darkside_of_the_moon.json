@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_darkside_of_the_moon",
+  "title": "Darkside of the Moon",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q130603376",
+    "imdb": "tt33810406",
+    "tmdb": 270704
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}
