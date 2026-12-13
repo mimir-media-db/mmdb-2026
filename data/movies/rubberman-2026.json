@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_rubberman_2026",
+  "title": "Rubberman",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q96402992",
+    "imdb": "tt0379968",
+    "tmdb": 346438
+  },
+  "last_updated": "2026-12-13"
+}
