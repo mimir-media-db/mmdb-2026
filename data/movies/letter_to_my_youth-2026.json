@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_letter_to_my_youth_2026",
+  "title": "A Letter to My Youth",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q140306984",
+    "imdb": "tt39240255",
+    "tmdb": 1602705
+  },
+  "last_updated": "2026-12-13",
+  "runtime_minutes": 135
+}
