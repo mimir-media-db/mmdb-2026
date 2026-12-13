@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_pamilya_sagrado",
+  "title": "Pamilya Sagrado",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q125935717",
+    "imdb": "tt31961976",
+    "tmdb": 256429
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}
