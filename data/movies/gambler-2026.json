@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_gambler_2026",
+  "title": "The Gambler",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q111943521",
+    "imdb": "tt9447594",
+    "tmdb": 606009
+  },
+  "last_updated": "2026-12-13",
+  "runtime_minutes": 121
+}

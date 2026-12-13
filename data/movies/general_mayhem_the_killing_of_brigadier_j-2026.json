@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_general_mayhem_the_killing_of_brigadier_j_2026",
+  "title": "General Mayhem: The Killing of Brigadier J",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141533480",
+    "imdb": "tt46084824",
+    "tmdb": 1773587
+  },
+  "last_updated": "2026-12-13",
+  "release_date": "2026-09-18",
+  "runtime_minutes": 89
+}
