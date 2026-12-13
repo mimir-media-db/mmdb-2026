@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_halik_ng_vampira_2026",
+  "title": "Halik ng Vampira",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q112567218",
+    "imdb": "tt0335137",
+    "tmdb": 291002
+  },
+  "last_updated": "2026-12-13"
+}
