@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_yesterdays_glitter",
+  "title": "Yesterday's Glitter",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q10883234",
+    "imdb": "tt0821263",
+    "tmdb": 109647
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}
