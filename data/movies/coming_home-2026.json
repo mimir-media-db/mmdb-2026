@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_coming_home_2026",
+  "title": "Coming Home",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142351805",
+    "imdb": "tt39073352",
+    "tmdb": 1590752
+  },
+  "last_updated": "2026-12-13"
+}
