@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_minute_to_win_it",
+  "title": "Minute to Win It",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q25561443"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null,
+  "total_episodes": 271
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_toni",
+  "title": "Toni",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q115532819"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

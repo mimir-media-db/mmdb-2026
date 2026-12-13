@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_airport_diary_ii",
+  "title": "The Airport Diary II",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q140042251"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null,
+  "total_episodes": 10
+}

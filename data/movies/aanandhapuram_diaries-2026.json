@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_aanandhapuram_diaries_2026",
+  "title": "Aanandhapuram Diaries",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q132183155",
+    "imdb": "tt28997111",
+    "tmdb": 1177652
+  },
+  "last_updated": "2026-12-13"
+}

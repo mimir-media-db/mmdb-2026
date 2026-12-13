@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_earth_song_2026",
+  "title": "Earth Song",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q137686379",
+    "imdb": "tt29003193",
+    "tmdb": 1204010
+  },
+  "last_updated": "2026-12-13",
+  "release_date": "2026-04-30",
+  "runtime_minutes": 118
+}

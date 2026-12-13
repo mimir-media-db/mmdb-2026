@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_broken_trust",
+  "title": "Broken Trust",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q125965755",
+    "imdb": "tt32261064",
+    "tmdb": 253322
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

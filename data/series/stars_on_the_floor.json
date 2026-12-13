@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_stars_on_the_floor",
+  "title": "Stars on the Floor",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q137557575",
+    "imdb": "tt36742703",
+    "tmdb": 314052
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

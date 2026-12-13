@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_world_war_ii_the_war_chronicles",
+  "title": "World War II: The War Chronicles",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q135196462",
+    "imdb": "tt0248658",
+    "tmdb": 90261
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

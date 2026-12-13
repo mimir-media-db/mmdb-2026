@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "m_second_case_of_seetharam_2026",
+  "title": "Second Case of Seetharam",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q139741834",
+    "imdb": "tt39444607"
+  },
+  "last_updated": "2026-12-13"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_this_is_paris_2026",
+  "title": "This Is Paris",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q101245194",
+    "imdb": "tt10306228",
+    "tmdb": 665052
+  },
+  "last_updated": "2026-12-13"
+}

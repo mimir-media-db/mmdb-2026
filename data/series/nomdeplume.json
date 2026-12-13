@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_nomdeplume",
+  "title": "Nom-de-Plume",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q137368873",
+    "imdb": "tt4795020"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

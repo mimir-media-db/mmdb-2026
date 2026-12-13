@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_anticrime_squad",
+  "title": "Anti-Crime Squad",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q10912760",
+    "imdb": "tt9564730",
+    "tmdb": 109426
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

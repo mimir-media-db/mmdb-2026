@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_airport_diary",
+  "title": "The Airport Diary",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q124290430",
+    "imdb": "tt31066683",
+    "tmdb": 243236
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null,
+  "total_episodes": 10
+}

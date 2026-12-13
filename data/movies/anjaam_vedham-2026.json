@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_anjaam_vedham_2026",
+  "title": "Anjaam Vedham",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136673372",
+    "imdb": "tt31841125",
+    "tmdb": 1571260
+  },
+  "last_updated": "2026-12-13"
+}

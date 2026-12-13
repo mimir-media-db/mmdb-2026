@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_baby_udon_2026",
+  "title": "Baby Udon",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141027867",
+    "imdb": "tt39388291",
+    "tmdb": 1622688
+  },
+  "last_updated": "2026-12-13",
+  "release_date": "2026-09-03",
+  "runtime_minutes": 115
+}

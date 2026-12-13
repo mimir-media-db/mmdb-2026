@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_human_senses",
+  "title": "Human senses",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q12033498",
+    "imdb": "tt0372068",
+    "tmdb": 102094
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null,
+  "total_episodes": 3
+}

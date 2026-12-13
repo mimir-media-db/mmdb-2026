@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_motorway_cops",
+  "title": "Motorway Cops",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q64734936",
+    "imdb": "tt2805538",
+    "tmdb": 73250
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null,
+  "total_seasons": 7,
+  "total_episodes": 33
+}

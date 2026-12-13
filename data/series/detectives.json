@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_detectives",
+  "title": "The Detectives",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q41498435",
+    "imdb": "tt4855124",
+    "tmdb": 86827
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_head_hunters",
+  "title": "Head Hunters",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q74826419",
+    "imdb": "tt10256170"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

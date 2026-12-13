@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_great_canadian_railway_journeys",
+  "title": "Great Canadian Railway Journeys",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q65122715"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

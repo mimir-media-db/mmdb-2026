@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_mrs_revenge",
+  "title": "Mrs. Revenge",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q136669081",
+    "imdb": "tt37140455",
+    "tmdb": 276567
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

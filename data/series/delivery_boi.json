@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_delivery_boi",
+  "title": "Delivery Boi",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141814040"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

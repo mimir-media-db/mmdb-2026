@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_autopsy_dead_body_can_talk_2026",
+  "title": "Autopsy: Dead Body Can Talk",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141189454",
+    "imdb": "tt44126904",
+    "tmdb": 1716810
+  },
+  "last_updated": "2026-12-13",
+  "release_date": "2026-09-03",
+  "runtime_minutes": 112
+}

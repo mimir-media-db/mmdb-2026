@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_mommy_dearest",
+  "title": "Mommy Dearest",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q131447903",
+    "imdb": "tt35852537",
+    "tmdb": 285323
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

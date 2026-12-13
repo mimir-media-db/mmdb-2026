@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_animals_in_love",
+  "title": "Animals in Love",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q132897293",
+    "imdb": "tt4420128",
+    "tmdb": 85440
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

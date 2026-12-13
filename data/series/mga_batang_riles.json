@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_mga_batang_riles",
+  "title": "Mga Batang Riles",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q131465534",
+    "imdb": "tt34463003",
+    "tmdb": 281099
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

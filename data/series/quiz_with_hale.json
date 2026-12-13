@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_quiz_with_hale",
+  "title": "Quiz with Hale",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q18535357",
+    "imdb": "tt4195908"
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

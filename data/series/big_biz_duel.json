@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_big_biz_duel",
+  "title": "Big Biz Duel",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q130317644",
+    "imdb": "tt33376989",
+    "tmdb": 270738
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}

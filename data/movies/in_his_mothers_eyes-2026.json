@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_in_his_mothers_eyes_2026",
+  "title": "In His Mother's Eyes",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q126889458",
+    "imdb": "tt30226237",
+    "tmdb": 1189441
+  },
+  "last_updated": "2026-12-13",
+  "runtime_minutes": 107
+}

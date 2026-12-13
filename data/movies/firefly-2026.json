@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_firefly_2026",
+  "title": "Firefly",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q134289403",
+    "imdb": "tt27662417",
+    "tmdb": 1468063
+  },
+  "last_updated": "2026-12-13"
+}
