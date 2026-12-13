@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_always_jane",
+  "title": "Always Jane",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q109535053",
+    "imdb": "tt15526556",
+    "tmdb": 137208
+  },
+  "last_updated": "2026-12-13",
+  "end_year": null
+}
