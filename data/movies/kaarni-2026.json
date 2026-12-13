@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "m_kaarni_2026",
+  "title": "Kaarni",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q134457188",
+    "imdb": "tt9049486"
+  },
+  "last_updated": "2026-12-13"
+}
