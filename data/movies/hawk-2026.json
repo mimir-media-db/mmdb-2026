@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_hawk_2026",
+  "title": "The Hawk",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q104834279",
+    "imdb": "tt0029399",
+    "tmdb": 354116
+  },
+  "last_updated": "2026-12-14"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_hour_of_reckoning_2026",
+  "title": "Hour of Reckoning",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q108532070",
+    "imdb": "tt0018015",
+    "tmdb": 1656214
+  },
+  "last_updated": "2026-12-14"
+}
