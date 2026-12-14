@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "m_eva_brauns_private_films_2026",
+  "title": "Eva Braun's private films",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q66339390"
+  },
+  "last_updated": "2026-12-14"
+}
