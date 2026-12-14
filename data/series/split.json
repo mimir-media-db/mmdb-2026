@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_split",
+  "title": "Split",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q123223074",
+    "imdb": "tt15206568",
+    "tmdb": 211170
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null,
+  "total_episodes": 5
+}

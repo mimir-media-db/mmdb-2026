@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_dark_skies_2026",
+  "title": "Dark Skies",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q104834368",
+    "imdb": "tt0019804",
+    "tmdb": 1575697
+  },
+  "last_updated": "2026-12-14"
+}

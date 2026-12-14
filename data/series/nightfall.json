@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_nightfall",
+  "title": "The Nightfall",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q130298596",
+    "imdb": "tt33246682",
+    "tmdb": 261918
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 35
+}

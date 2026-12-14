@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_lineup_2026",
+  "title": "The Line-Up",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q106795722",
+    "imdb": "tt0025296",
+    "tmdb": 600728
+  },
+  "last_updated": "2026-12-14"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "m_speed_2026",
+  "title": "Speed",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q108325041",
+    "imdb": "tt0016380"
+  },
+  "last_updated": "2026-12-14"
+}

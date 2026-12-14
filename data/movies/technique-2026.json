@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_technique_2026",
+  "title": "The Technique",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141222366",
+    "imdb": "tt36155806",
+    "tmdb": 1448035
+  },
+  "last_updated": "2026-12-14"
+}

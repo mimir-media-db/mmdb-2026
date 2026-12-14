@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_conatus_2026",
+  "title": "CONATUS",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142377815"
+  },
+  "last_updated": "2026-12-14",
+  "release_date": "2026-07-22",
+  "runtime_minutes": 72
+}

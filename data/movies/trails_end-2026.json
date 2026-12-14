@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "m_trails_end_2026",
+  "title": "Trails End",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q105085901",
+    "imdb": "tt0027129"
+  },
+  "last_updated": "2026-12-14"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_filipinana_2026",
+  "title": "Filipiñana",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q137836697",
+    "imdb": "tt29512008",
+    "tmdb": 1417935
+  },
+  "last_updated": "2026-12-14",
+  "runtime_minutes": 99
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_kapamilya_deal_or_no_deal",
+  "title": "Kapamilya, Deal or No Deal",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q6366438"
+  },
+  "last_updated": "2026-12-14",
+  "end_year": 2016,
+  "total_seasons": 6,
+  "total_episodes": 875
+}

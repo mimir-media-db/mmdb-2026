@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_primrose_path_2026",
+  "title": "Primrose Path",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q111914242",
+    "imdb": "tt0022278",
+    "tmdb": 266409
+  },
+  "last_updated": "2026-12-14",
+  "runtime_minutes": 71
+}

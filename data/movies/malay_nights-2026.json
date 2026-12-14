@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_malay_nights_2026",
+  "title": "Malay Nights",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q111902346",
+    "imdb": "tt0023176",
+    "tmdb": 221887
+  },
+  "last_updated": "2026-12-14"
+}

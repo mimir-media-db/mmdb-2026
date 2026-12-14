@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_babysitter_2026",
+  "title": "The Babysitter",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130473706",
+    "imdb": "tt0064055",
+    "tmdb": 67968
+  },
+  "last_updated": "2026-12-14",
+  "runtime_minutes": 76
+}

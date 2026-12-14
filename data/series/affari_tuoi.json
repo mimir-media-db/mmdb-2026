@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_affari_tuoi",
+  "title": "Affari tuoi",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q16058156",
+    "imdb": "tt0976265",
+    "tmdb": 12891
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null,
+  "total_seasons": 15
+}

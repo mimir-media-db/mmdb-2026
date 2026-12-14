@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_milo_2026",
+  "title": "Milo",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136663112",
+    "imdb": "tt38770358",
+    "tmdb": 1560399
+  },
+  "last_updated": "2026-12-14",
+  "release_date": "2026-09-24"
+}

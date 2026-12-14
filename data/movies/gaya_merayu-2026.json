@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "m_gaya_merayu_2026",
+  "title": "Gaya Merayu",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q109252795"
+  },
+  "last_updated": "2026-12-14",
+  "runtime_minutes": 86
+}

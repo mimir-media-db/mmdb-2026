@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_alliance",
+  "title": "Alliance",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q123058865",
+    "imdb": "tt28114822",
+    "tmdb": 231646
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null,
+  "total_episodes": 36
+}

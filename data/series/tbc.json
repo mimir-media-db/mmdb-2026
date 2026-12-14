@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_tbc",
+  "title": "イブニング・ニュース TBC",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q11286988"
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null
+}

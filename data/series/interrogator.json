@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_interrogator",
+  "title": "The Interrogator",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142564039"
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_spring_night_summer_night_2026",
+  "title": "Spring Night, Summer Night",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136352634",
+    "imdb": "tt0247527",
+    "tmdb": 333202
+  },
+  "last_updated": "2026-12-14",
+  "runtime_minutes": 82
+}

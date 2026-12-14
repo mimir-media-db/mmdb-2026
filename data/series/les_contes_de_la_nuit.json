@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_les_contes_de_la_nuit",
+  "title": "Les Contes de la nuit",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q109043171"
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null
+}

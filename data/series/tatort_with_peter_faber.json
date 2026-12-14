@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_tatort_with_peter_faber",
+  "title": "Tatort with Peter Faber",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q110994246"
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_hair_tales",
+  "title": "The Hair Tales",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q124333919"
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null
+}

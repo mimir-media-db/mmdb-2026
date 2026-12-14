@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_after_the_fog_2026",
+  "title": "After the Fog",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q110971805",
+    "imdb": "tt0019625",
+    "tmdb": 266253
+  },
+  "last_updated": "2026-12-14",
+  "runtime_minutes": 62
+}

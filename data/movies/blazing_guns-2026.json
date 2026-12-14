@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_blazing_guns_2026",
+  "title": "Blazing Guns",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q106838669",
+    "imdb": "tt0158502",
+    "tmdb": 351781
+  },
+  "last_updated": "2026-12-14"
+}

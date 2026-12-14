@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_tehran_2026",
+  "title": "Tehran",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q123740700",
+    "imdb": "tt21818782",
+    "tmdb": 942058
+  },
+  "last_updated": "2026-12-14"
+}

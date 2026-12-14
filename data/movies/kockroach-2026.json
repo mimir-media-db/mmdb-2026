@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_kockroach_2026",
+  "title": "Kockroach",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q139323814",
+    "imdb": "tt38072404",
+    "tmdb": 1538228
+  },
+  "last_updated": "2026-12-14"
+}

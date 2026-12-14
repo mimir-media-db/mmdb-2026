@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_two_gun_troubador_2026",
+  "title": "Two Gun Troubador",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q85811271",
+    "imdb": "tt0032068",
+    "tmdb": 769528
+  },
+  "last_updated": "2026-12-14"
+}

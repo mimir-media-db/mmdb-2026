@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_befrienders",
+  "title": "The Befrienders",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q7716302",
+    "imdb": "tt0224834",
+    "tmdb": 9647
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 11
+}

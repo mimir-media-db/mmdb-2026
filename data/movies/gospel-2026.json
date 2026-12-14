@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_gospel_2026",
+  "title": "Gospel",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130753834",
+    "imdb": "tt24084864",
+    "tmdb": 1069561
+  },
+  "last_updated": "2026-12-14"
+}

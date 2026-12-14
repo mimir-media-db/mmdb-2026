@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_from_roger_moore_with_love_2026",
+  "title": "From Roger Moore with Love",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q135420099",
+    "imdb": "tt34899963",
+    "tmdb": 1388244
+  },
+  "last_updated": "2026-12-14",
+  "runtime_minutes": 80
+}

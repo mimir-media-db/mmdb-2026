@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_ultra_quiz",
+  "title": "Ultra Quiz",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q7880487"
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null
+}
