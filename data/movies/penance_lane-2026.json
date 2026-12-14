@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_penance_lane_2026",
+  "title": "Penance Lane",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130641187",
+    "imdb": "tt1964995",
+    "tmdb": 695569
+  },
+  "last_updated": "2026-12-14",
+  "runtime_minutes": 84
+}
