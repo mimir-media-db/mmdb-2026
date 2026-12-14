@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_man_trailer_2026",
+  "title": "The Man Trailer",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q113851931",
+    "imdb": "tt0025450",
+    "tmdb": 600725
+  },
+  "last_updated": "2026-12-14",
+  "runtime_minutes": 59
+}
