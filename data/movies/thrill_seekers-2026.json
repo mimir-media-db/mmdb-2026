@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_thrill_seekers_2026",
+  "title": "The Thrill Seekers",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q110722771",
+    "imdb": "tt0170680",
+    "tmdb": 678875
+  },
+  "last_updated": "2026-12-14"
+}
