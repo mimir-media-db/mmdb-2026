@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_numb_2026",
+  "title": "Numb",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q137569684",
+    "imdb": "tt39212906",
+    "tmdb": 1567787
+  },
+  "last_updated": "2026-12-14",
+  "release_date": "2026-09-25",
+  "runtime_minutes": 118
+}
