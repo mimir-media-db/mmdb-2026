@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_aile",
+  "title": "Aile",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q116234238",
+    "imdb": "tt21764804",
+    "tmdb": 219446
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null,
+  "total_seasons": 2,
+  "total_episodes": 30
+}
