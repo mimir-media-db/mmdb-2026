@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_wheel_of_fortune",
+  "title": "Wheel of Fortune",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q7992028",
+    "imdb": "tt0200395",
+    "tmdb": 780
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null,
+  "total_seasons": 14,
+  "total_episodes": 735
+}
