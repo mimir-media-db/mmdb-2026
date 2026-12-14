@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_el_precio_de_la_fama",
+  "title": "El precio de la fama",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q139972267",
+    "imdb": "tt35433305",
+    "tmdb": 324175
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null
+}
