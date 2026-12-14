@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_beware_spooks_2026",
+  "title": "Beware Spooks!",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q111022276",
+    "imdb": "tt0031095",
+    "tmdb": 238902
+  },
+  "last_updated": "2026-12-14"
+}
