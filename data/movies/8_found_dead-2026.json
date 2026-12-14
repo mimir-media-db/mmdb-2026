@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_8_found_dead_2026",
+  "title": "8 Found Dead",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q124364821",
+    "imdb": "tt14571220",
+    "tmdb": 1035705
+  },
+  "last_updated": "2026-12-14",
+  "runtime_minutes": 83
+}
