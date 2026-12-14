@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_outsiders",
+  "title": "The Outsiders",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q11282605",
+    "imdb": "tt4370910",
+    "tmdb": 80987
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null,
+  "total_episodes": 20
+}
