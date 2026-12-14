@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_honey",
+  "title": "Honey",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141272692",
+    "imdb": "tt36329495",
+    "tmdb": 287296
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null
+}
