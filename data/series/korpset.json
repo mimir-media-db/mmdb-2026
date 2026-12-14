@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_korpset",
+  "title": "Korpset",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q61953873",
+    "tmdb": 69576
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null
+}
