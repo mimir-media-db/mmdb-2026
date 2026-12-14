@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_mrt",
+  "title": "MRTイブニング・ニュース",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q11232132"
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null
+}

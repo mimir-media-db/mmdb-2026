@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_marble_hall_murders",
+  "title": "Marble Hall Murders",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141253495",
+    "imdb": "tt35617054",
+    "tmdb": 283319
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null
+}
