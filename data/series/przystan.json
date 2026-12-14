@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_przystan",
+  "title": "Przystań",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q11830243",
+    "imdb": "tt1599164",
+    "tmdb": 273361
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 13
+}
