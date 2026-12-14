@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_wanted_by_the_law_2026",
+  "title": "Wanted by the Law",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q104881932",
+    "imdb": "tt0015470",
+    "tmdb": 1876319
+  },
+  "last_updated": "2026-12-14"
+}
