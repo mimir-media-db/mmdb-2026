@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_riviera_police",
+  "title": "Riviera Police",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q124571027",
+    "imdb": "tt0159909",
+    "tmdb": 23892
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 13
+}
