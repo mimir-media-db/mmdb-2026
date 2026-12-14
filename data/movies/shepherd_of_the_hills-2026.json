@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_shepherd_of_the_hills_2026",
+  "title": "The Shepherd of the Hills",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q90131865",
+    "imdb": "tt0057492",
+    "tmdb": 1160985
+  },
+  "last_updated": "2026-12-14"
+}

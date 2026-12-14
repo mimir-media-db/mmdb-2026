@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_swellhead_2026",
+  "title": "Swellhead",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q106816835",
+    "imdb": "tt0027066",
+    "tmdb": 600888
+  },
+  "last_updated": "2026-12-14"
+}
