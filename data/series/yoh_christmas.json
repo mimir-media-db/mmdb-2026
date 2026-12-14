@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_yoh_christmas",
+  "title": "Yoh! Christmas",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q124048200",
+    "imdb": "tt28948476",
+    "tmdb": 238755
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null
+}
