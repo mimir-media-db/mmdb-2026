@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_luck_of_roaring_camp_2026",
+  "title": "Luck of Roaring Camp",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q110801780",
+    "imdb": "tt0029174",
+    "tmdb": 313332
+  },
+  "last_updated": "2026-12-14"
+}
