@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_de_la_comediefrancaise_2026",
+  "title": "De la Comédie-Française",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q138748970",
+    "imdb": "tt37846373",
+    "tmdb": 1496491
+  },
+  "last_updated": "2026-12-14",
+  "release_date": "2026-11-26",
+  "runtime_minutes": 76
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_dragon_knight_2026",
+  "title": "Dragon Knight",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130753803",
+    "imdb": "tt13117446",
+    "tmdb": 919355
+  },
+  "last_updated": "2026-12-14"
+}

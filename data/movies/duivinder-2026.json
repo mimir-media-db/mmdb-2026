@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_duivinder_2026",
+  "title": "Duivinder",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q138267456",
+    "imdb": "tt35498420",
+    "tmdb": 1399320
+  },
+  "last_updated": "2026-12-14",
+  "release_date": "2026-02-05",
+  "runtime_minutes": 90
+}
