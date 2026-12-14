@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_gold_orda_tv_series",
+  "title": "Gold Orda (TV, series)",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q55658009",
+    "imdb": "tt9600798",
+    "tmdb": 78302
+  },
+  "last_updated": "2026-12-14",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 16
+}
