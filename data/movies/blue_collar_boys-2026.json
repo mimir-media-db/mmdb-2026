@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_blue_collar_boys_2026",
+  "title": "Blue Collar Boys",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q124024665",
+    "imdb": "tt1609481",
+    "tmdb": 150123
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 93
+}
