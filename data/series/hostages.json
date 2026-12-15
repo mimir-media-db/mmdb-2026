@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_hostages",
+  "title": "Hostages",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q115020829",
+    "imdb": "tt22074190",
+    "tmdb": 209728
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null
+}

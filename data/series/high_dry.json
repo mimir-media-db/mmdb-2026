@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_high_dry",
+  "title": "High & Dry",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q56275971",
+    "imdb": "tt8320894",
+    "tmdb": 79447
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 6
+}
