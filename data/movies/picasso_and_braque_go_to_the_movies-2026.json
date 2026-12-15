@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_picasso_and_braque_go_to_the_movies_2026",
+  "title": "Picasso and Braque Go to the Movies",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q132047961",
+    "imdb": "tt1326252",
+    "tmdb": 86500
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 60
+}
