@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_ordinary_sinner_2026",
+  "title": "Ordinary Sinner",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q106468477",
+    "imdb": "tt0259054",
+    "tmdb": 212058
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 92
+}
