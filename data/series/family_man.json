@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_family_man",
+  "title": "The Family Man",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q85807149",
+    "imdb": "tt9544034",
+    "tmdb": 93352
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null,
+  "total_seasons": 3,
+  "total_episodes": 26
+}
