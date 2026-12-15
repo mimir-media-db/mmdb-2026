@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_yolki_13_2026",
+  "title": "Yolki 13",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141067187",
+    "imdb": "tt41167550",
+    "tmdb": 1644597
+  },
+  "last_updated": "2026-12-15"
+}
