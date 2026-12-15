@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_cardboard_city_2026",
+  "title": "Cardboard City",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q139665838",
+    "imdb": "tt37066286",
+    "tmdb": 1489609
+  },
+  "last_updated": "2026-12-15"
+}
