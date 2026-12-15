@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_i_am_not_a_hipster_2026",
+  "title": "I Am Not a Hipster",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q97574153",
+    "imdb": "tt2091318",
+    "tmdb": 84283
+  },
+  "last_updated": "2026-12-15"
+}

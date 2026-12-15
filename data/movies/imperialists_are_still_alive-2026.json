@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_imperialists_are_still_alive_2026",
+  "title": "The Imperialists Are Still Alive!",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q126981212",
+    "imdb": "tt1423593",
+    "tmdb": 93223
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 90
+}
