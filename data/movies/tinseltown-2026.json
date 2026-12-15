@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_tinseltown_2026",
+  "title": "Tinseltown",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q129675989",
+    "imdb": "tt0120095",
+    "tmdb": 296543
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 85
+}
