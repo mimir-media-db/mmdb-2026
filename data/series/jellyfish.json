@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_jellyfish",
+  "title": "Jellyfish",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q110504587",
+    "imdb": "tt14874502",
+    "tmdb": 339769
+  },
+  "last_updated": "2026-12-15",
+  "end_year": 2026,
+  "total_seasons": 1,
+  "total_episodes": 8
+}
