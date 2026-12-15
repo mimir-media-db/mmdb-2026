@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_jess_moss_2026",
+  "title": "Jess + Moss",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q129168186",
+    "imdb": "tt1787731",
+    "tmdb": 79554
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 83
+}
