@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_mating_game",
+  "title": "The Mating Game",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142573177"
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null
+}
