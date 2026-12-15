@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_por_voce",
+  "title": "Por Você",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141282402",
+    "imdb": "tt43745049",
+    "tmdb": 312650
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null
+}
