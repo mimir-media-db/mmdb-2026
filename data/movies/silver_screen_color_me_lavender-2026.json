@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_silver_screen_color_me_lavender_2026",
+  "title": "The Silver Screen: Color Me Lavender",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q129675971",
+    "imdb": "tt0152444",
+    "tmdb": 135787
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 100
+}

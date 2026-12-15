@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_serving_up_richard_2026",
+  "title": "Serving Up Richard",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q113540727",
+    "imdb": "tt1766143",
+    "tmdb": 123244
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 106
+}
