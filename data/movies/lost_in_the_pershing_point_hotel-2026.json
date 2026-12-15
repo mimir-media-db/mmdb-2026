@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_lost_in_the_pershing_point_hotel_2026",
+  "title": "Lost in the Pershing Point Hotel",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q115516762",
+    "imdb": "tt0201737",
+    "tmdb": 287845
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 102
+}
