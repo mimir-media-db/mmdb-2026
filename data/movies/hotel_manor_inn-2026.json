@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_hotel_manor_inn_2026",
+  "title": "The Hotel Manor Inn",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q112077853",
+    "imdb": "tt0119321"
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 92
+}

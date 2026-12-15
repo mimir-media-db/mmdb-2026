@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_holy_land_2026",
+  "title": "The Holy Land",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q97356225",
+    "imdb": "tt0283387",
+    "tmdb": 61545
+  },
+  "last_updated": "2026-12-15"
+}

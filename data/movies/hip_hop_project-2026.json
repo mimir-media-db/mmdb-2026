@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_hip_hop_project_2026",
+  "title": "The Hip Hop Project",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q127038391",
+    "imdb": "tt0800272",
+    "tmdb": 50298
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 88
+}
