@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_riot",
+  "title": "The Riot",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142571573",
+    "imdb": "tt38681839",
+    "tmdb": 338215
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null
+}

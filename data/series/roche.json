@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_roche",
+  "title": "Roche",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142573023"
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null
+}
