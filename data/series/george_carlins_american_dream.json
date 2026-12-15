@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_george_carlins_american_dream",
+  "title": "George Carlin's American Dream",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q112108191",
+    "imdb": "tt12899886",
+    "tmdb": 201123
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null,
+  "total_episodes": 2
+}
