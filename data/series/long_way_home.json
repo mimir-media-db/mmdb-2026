@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_long_way_home",
+  "title": "The Long Way Home",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142572830"
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null
+}

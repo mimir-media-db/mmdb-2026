@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_late_friday",
+  "title": "Late Friday",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142535204",
+    "imdb": "tt0272696"
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null
+}
