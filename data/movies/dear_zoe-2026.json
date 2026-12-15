@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_dear_zoe_2026",
+  "title": "Dear Zoe",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q97823874",
+    "imdb": "tt1657865",
+    "tmdb": 646473
+  },
+  "last_updated": "2026-12-15"
+}
