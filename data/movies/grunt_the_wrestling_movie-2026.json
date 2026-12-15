@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_grunt_the_wrestling_movie_2026",
+  "title": "Grunt! The Wrestling Movie",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q132131885",
+    "imdb": "tt0089233",
+    "tmdb": 86200
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 90
+}
