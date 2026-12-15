@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_who_killed_alex_odeh_2026",
+  "title": "Who Killed Alex Odeh?",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q137384593",
+    "imdb": "tt39150038",
+    "tmdb": 1162823
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 84
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_dirty_laundry_2026",
+  "title": "Dirty Laundry",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131956913",
+    "imdb": "tt0116108",
+    "tmdb": 1715933
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 91
+}

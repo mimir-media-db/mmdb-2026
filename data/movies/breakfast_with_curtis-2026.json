@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_breakfast_with_curtis_2026",
+  "title": "Breakfast with Curtis",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q96373922",
+    "imdb": "tt2062497",
+    "tmdb": 134666
+  },
+  "last_updated": "2026-12-15"
+}

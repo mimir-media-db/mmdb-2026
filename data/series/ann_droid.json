@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_ann_droid",
+  "title": "Ann Droid",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q136513221",
+    "imdb": "tt37788031",
+    "tmdb": 292108
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null
+}

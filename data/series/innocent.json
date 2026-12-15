@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_innocent",
+  "title": "Innocent",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q113679735",
+    "tmdb": 209044
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null
+}

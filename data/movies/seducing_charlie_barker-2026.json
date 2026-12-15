@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_seducing_charlie_barker_2026",
+  "title": "Seducing Charlie Barker",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q115978755",
+    "imdb": "tt1539017",
+    "tmdb": 85465
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 93
+}

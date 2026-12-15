@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_voy_a_pasarmelo_mejor_2026",
+  "title": "Voy a pasármelo mejor",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q135112477",
+    "imdb": "tt33820306",
+    "tmdb": 1358831
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 90
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_bon_dia_bonica",
+  "title": "Bon dia, bonica",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q28382416",
+    "imdb": "tt1912588",
+    "tmdb": 345613
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null,
+  "total_seasons": 2,
+  "total_episodes": 120
+}

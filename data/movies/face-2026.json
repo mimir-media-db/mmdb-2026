@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_face_2026",
+  "title": "Face",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q104862282",
+    "imdb": "tt0293146",
+    "tmdb": 292090
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 89
+}

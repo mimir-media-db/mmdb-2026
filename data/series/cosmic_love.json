@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_cosmic_love",
+  "title": "Cosmic Love",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q113588362",
+    "imdb": "tt19896302",
+    "tmdb": 197463
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 10
+}

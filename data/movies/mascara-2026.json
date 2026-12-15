@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_mascara_2026",
+  "title": "Mascara",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q115516980",
+    "imdb": "tt0188052",
+    "tmdb": 140519
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 94
+}

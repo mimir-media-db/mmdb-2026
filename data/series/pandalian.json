@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_pandalian",
+  "title": "Pandalian",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q7130468"
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null
+}

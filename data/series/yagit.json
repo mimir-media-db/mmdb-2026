@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_yagit",
+  "title": "Yagit",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q17478535",
+    "imdb": "tt4906522",
+    "tmdb": 222003
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null,
+  "total_seasons": 2,
+  "total_episodes": 203
+}

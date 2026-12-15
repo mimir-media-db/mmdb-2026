@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_modern_love_is_automatic_2026",
+  "title": "Modern Love Is Automatic",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q115517090",
+    "imdb": "tt1322953",
+    "tmdb": 167731
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 93
+}

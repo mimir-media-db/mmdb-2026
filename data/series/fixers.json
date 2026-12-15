@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_fixers",
+  "title": "The Fixers",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142571367",
+    "imdb": "tt39495239",
+    "tmdb": 312663
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null
+}

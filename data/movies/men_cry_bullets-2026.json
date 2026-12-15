@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_men_cry_bullets_2026",
+  "title": "Men Cry Bullets",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q101245327",
+    "imdb": "tt0148462",
+    "tmdb": 214735
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 106
+}

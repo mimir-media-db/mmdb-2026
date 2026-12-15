@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_young_unknowns_2026",
+  "title": "The Young Unknowns",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136698122",
+    "imdb": "tt0186719",
+    "tmdb": 146269
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 87
+}

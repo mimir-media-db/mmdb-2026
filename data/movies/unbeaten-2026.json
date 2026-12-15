@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_unbeaten_2026",
+  "title": "Unbeaten",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q125265351",
+    "imdb": "tt1909360",
+    "tmdb": 274280
+  },
+  "last_updated": "2026-12-15"
+}

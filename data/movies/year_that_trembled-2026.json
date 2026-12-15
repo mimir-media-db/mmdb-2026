@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_year_that_trembled_2026",
+  "title": "The Year That Trembled",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q97354560",
+    "imdb": "tt0288324",
+    "tmdb": 117168
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 104
+}

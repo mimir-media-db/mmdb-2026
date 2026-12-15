@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_wirey_spindell_2026",
+  "title": "Wirey Spindell",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q115978808",
+    "imdb": "tt0153866",
+    "tmdb": 97805
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 101
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_cracking_up_2026",
+  "title": "Cracking Up",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q105952308",
+    "imdb": "tt0109495",
+    "tmdb": 681693
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 92
+}

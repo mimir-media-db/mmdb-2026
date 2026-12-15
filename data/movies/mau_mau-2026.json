@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_mau_mau_2026",
+  "title": "Mau Mau",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131453338",
+    "imdb": "tt0042721",
+    "tmdb": 355572
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 58
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_big_house",
+  "title": "The Big House",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q7717670",
+    "imdb": "tt0403728",
+    "tmdb": 4998
+  },
+  "last_updated": "2026-12-15",
+  "end_year": 2004,
+  "total_seasons": 1,
+  "total_episodes": 6
+}

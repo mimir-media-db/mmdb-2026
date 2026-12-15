@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_we_hunt_together",
+  "title": "We Hunt Together",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q94988590",
+    "imdb": "tt10661302",
+    "tmdb": 104068
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null
+}

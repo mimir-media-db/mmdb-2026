@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_second_best_2026",
+  "title": "Second Best",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131612508",
+    "imdb": "tt0328390",
+    "tmdb": 52095
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 86
+}
