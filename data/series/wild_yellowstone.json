@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_wild_yellowstone",
+  "title": "Wild Yellowstone",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q75726957",
+    "imdb": "tt11669950",
+    "tmdb": 92210
+  },
+  "last_updated": "2026-12-15",
+  "end_year": null,
+  "total_episodes": 2
+}
