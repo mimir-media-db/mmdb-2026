@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_making_grace_2026",
+  "title": "Making Grace",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136479589",
+    "imdb": "tt0475333",
+    "tmdb": 169774
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 87
+}

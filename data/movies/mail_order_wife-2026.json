@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_mail_order_wife_2026",
+  "title": "Mail Order Wife",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q128629736",
+    "imdb": "tt0377088",
+    "tmdb": 47524
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 92
+}

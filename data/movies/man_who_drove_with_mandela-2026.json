@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_man_who_drove_with_mandela_2026",
+  "title": "The Man Who Drove with Mandela",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131872898",
+    "imdb": "tt0168056",
+    "tmdb": 360730
+  },
+  "last_updated": "2026-12-15",
+  "runtime_minutes": 82
+}
