@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_dinx_2026",
+  "title": "DINX",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q114069360",
+    "imdb": "tt1264882",
+    "tmdb": 1196758
+  },
+  "last_updated": "2026-12-16"
+}
