@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_enigma_variations",
+  "title": "Enigma Variations",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141950098",
+    "imdb": "tt35587698",
+    "tmdb": 317040
+  },
+  "last_updated": "2026-12-16",
+  "end_year": null
+}
