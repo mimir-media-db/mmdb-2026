@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_walking_dead_webisodes",
+  "title": "The Walking Dead: Webisodes",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q139536557",
+    "imdb": "tt2022190",
+    "tmdb": 337307
+  },
+  "last_updated": "2026-12-16",
+  "end_year": null
+}
