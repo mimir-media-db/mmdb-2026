@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_paper",
+  "title": "The Paper",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q125893974",
+    "imdb": "tt32159809",
+    "tmdb": 253941
+  },
+  "last_updated": "2026-12-16",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 10
+}
