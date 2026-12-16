@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_al_baraneya_2026",
+  "title": "Al Baraneya",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141532062",
+    "imdb": "tt38687928"
+  },
+  "last_updated": "2026-12-16",
+  "release_date": "2026-09-03",
+  "runtime_minutes": 84
+}

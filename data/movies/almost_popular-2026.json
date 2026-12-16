@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_almost_popular_2026",
+  "title": "Almost Popular",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136089462",
+    "imdb": "tt27399130",
+    "tmdb": 1456391
+  },
+  "last_updated": "2026-12-16",
+  "runtime_minutes": 95
+}
