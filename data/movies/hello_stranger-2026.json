@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_hello_stranger_2026",
+  "title": "Hello Stranger",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q132407618",
+    "imdb": "tt30835278",
+    "tmdb": 1229275
+  },
+  "last_updated": "2026-12-16",
+  "runtime_minutes": 16
+}

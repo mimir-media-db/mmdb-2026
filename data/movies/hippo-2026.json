@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_hippo_2026",
+  "title": "Hippo",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131100532",
+    "imdb": "tt15468190",
+    "tmdb": 1081124
+  },
+  "last_updated": "2026-12-16"
+}

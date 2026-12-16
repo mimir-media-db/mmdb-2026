@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_houses_2026",
+  "title": "Houses",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131927634",
+    "imdb": "tt27750778",
+    "tmdb": 1416081
+  },
+  "last_updated": "2026-12-16",
+  "runtime_minutes": 98
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_hostages_2026",
+  "title": "Hostages",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136992553",
+    "imdb": "tt36264604",
+    "tmdb": 1442141
+  },
+  "last_updated": "2026-12-16",
+  "runtime_minutes": 86
+}
