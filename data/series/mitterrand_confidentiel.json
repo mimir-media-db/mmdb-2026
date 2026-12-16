@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_mitterrand_confidentiel",
+  "title": "Mitterrand confidentiel",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q134823190",
+    "imdb": "tt37319645",
+    "tmdb": 292162
+  },
+  "last_updated": "2026-12-16",
+  "end_year": null
+}
