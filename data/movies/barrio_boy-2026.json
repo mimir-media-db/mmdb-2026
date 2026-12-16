@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_barrio_boy_2026",
+  "title": "Barrio Boy",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q125546420",
+    "imdb": "tt6113456",
+    "tmdb": 1027822
+  },
+  "last_updated": "2026-12-16",
+  "runtime_minutes": 80
+}
