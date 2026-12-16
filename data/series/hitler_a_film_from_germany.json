@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_hitler_a_film_from_germany",
+  "title": "Hitler: A Film from Germany",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q828806",
+    "imdb": "tt0076147"
+  },
+  "last_updated": "2026-12-16",
+  "end_year": null
+}
