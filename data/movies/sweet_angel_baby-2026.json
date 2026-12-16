@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_sweet_angel_baby_2026",
+  "title": "Sweet Angel Baby",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130220341",
+    "imdb": "tt33077505",
+    "tmdb": 1326055
+  },
+  "last_updated": "2026-12-16",
+  "runtime_minutes": 96
+}

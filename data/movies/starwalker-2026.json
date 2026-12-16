@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_starwalker_2026",
+  "title": "Starwalker",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q134545991",
+    "imdb": "tt30223234",
+    "tmdb": 1475166
+  },
+  "last_updated": "2026-12-16"
+}

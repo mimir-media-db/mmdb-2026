@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_surrogate_2026",
+  "title": "The Surrogate",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q107122234",
+    "imdb": "tt10239320",
+    "tmdb": 681461
+  },
+  "last_updated": "2026-12-16"
+}
