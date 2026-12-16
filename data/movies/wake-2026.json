@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_wake_2026",
+  "title": "A Wake",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q123175002",
+    "imdb": "tt1507248",
+    "tmdb": 1176234
+  },
+  "last_updated": "2026-12-16"
+}

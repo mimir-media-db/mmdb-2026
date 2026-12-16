@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_wasaga_2026",
+  "title": "Wasaga",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q106770250",
+    "imdb": "tt0114895",
+    "tmdb": 552549
+  },
+  "last_updated": "2026-12-16"
+}
