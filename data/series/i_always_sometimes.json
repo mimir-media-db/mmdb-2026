@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_i_always_sometimes",
+  "title": "I Always Sometimes",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141599914",
+    "imdb": "tt33797178",
+    "tmdb": 273918
+  },
+  "last_updated": "2026-12-16",
+  "end_year": null,
+  "total_episodes": 6
+}
