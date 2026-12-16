@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_long_long_night_2026",
+  "title": "Long Long Night",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141534471",
+    "imdb": "tt39384404",
+    "tmdb": 1619996
+  },
+  "last_updated": "2026-12-16",
+  "release_date": "2026-09-12",
+  "runtime_minutes": 99
+}
