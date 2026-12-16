@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_feeling_randy_2026",
+  "title": "Feeling Randy",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131700260",
+    "imdb": "tt17345798",
+    "tmdb": 1073735
+  },
+  "last_updated": "2026-12-16",
+  "runtime_minutes": 81
+}
