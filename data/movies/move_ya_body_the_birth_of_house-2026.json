@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_move_ya_body_the_birth_of_house_2026",
+  "title": "Move Ya Body: The Birth of House",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q131750760",
+    "imdb": "tt28247874",
+    "tmdb": 1145969
+  },
+  "last_updated": "2026-12-16",
+  "runtime_minutes": 88
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_madden_pelicula_2026",
+  "title": "Madden (película)",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q129913280",
+    "imdb": "tt24818230",
+    "tmdb": 1131943
+  },
+  "last_updated": "2026-12-16",
+  "release_date": "2026-11-18"
+}
