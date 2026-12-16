@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_rock_pockets_2026",
+  "title": "Rock Pockets",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q114069046",
+    "imdb": "tt0992927",
+    "tmdb": 822415
+  },
+  "last_updated": "2026-12-16"
+}

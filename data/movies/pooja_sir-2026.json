@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_pooja_sir_2026",
+  "title": "Pooja, Sir",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130058861",
+    "imdb": "tt33030379",
+    "tmdb": 1025011
+  },
+  "last_updated": "2026-12-16"
+}

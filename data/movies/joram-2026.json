@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_joram_2026",
+  "title": "Joram",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q119307840",
+    "imdb": "tt23864864",
+    "tmdb": 1063708
+  },
+  "last_updated": "2026-12-16"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_between_steps",
+  "title": "Between Steps",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q137460425",
+    "imdb": "tt39087958",
+    "tmdb": 307106
+  },
+  "last_updated": "2026-12-16",
+  "end_year": null
+}

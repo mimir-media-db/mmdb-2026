@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_against_each_other",
+  "title": "Against Each Other",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q141622490",
+    "imdb": "tt46670887",
+    "tmdb": 345704
+  },
+  "last_updated": "2026-12-16",
+  "end_year": null,
+  "total_episodes": 114
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_squeeze_2026",
+  "title": "Squeeze",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q106322382",
+    "imdb": "tt0220773",
+    "tmdb": 504721
+  },
+  "last_updated": "2026-12-16"
+}

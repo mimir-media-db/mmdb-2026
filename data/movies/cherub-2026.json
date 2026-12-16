@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_cherub_2026",
+  "title": "Cherub",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q130385353",
+    "imdb": "tt32551579",
+    "tmdb": 1295000
+  },
+  "last_updated": "2026-12-16",
+  "runtime_minutes": 74
+}

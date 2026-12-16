@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_troldehjertets_hemmelighed",
+  "title": "Troldehjertets Hemmelighed",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q115921733",
+    "imdb": "tt23736874",
+    "tmdb": 217014
+  },
+  "last_updated": "2026-12-16",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 7
+}

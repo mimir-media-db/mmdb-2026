@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_maitreyaa_2026",
+  "title": "Maitreyaa",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141664519",
+    "imdb": "tt43738631",
+    "tmdb": 1880216
+  },
+  "last_updated": "2026-12-16"
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_home_fires",
+  "title": "Home Fires",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q20642711",
+    "imdb": "tt4015216",
+    "tmdb": 62048
+  },
+  "last_updated": "2026-12-16",
+  "end_year": null,
+  "total_seasons": 2,
+  "total_episodes": 11
+}

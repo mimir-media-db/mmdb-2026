@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_pedophile_2026",
+  "title": "The Pedophile",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q122781618",
+    "imdb": "tt3822766",
+    "tmdb": 630456
+  },
+  "last_updated": "2026-12-16",
+  "runtime_minutes": 13
+}

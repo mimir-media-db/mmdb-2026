@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_climate_in_therapy_2026",
+  "title": "Climate in Therapy",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q137359699",
+    "imdb": "tt18163368",
+    "tmdb": 951021
+  },
+  "last_updated": "2026-12-16",
+  "runtime_minutes": 64
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_omlo_2026",
+  "title": "Omlo",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q134457177",
+    "imdb": "tt31631483",
+    "tmdb": 1878810
+  },
+  "last_updated": "2026-12-16"
+}

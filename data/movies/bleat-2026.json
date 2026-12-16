@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_bleat_2026",
+  "title": "Bleat!",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q134309017",
+    "imdb": "tt36930290",
+    "tmdb": 1470470
+  },
+  "last_updated": "2026-12-16"
+}

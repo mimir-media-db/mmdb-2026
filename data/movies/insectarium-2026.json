@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_insectarium_2026",
+  "title": "Insectarium",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142614397",
+    "imdb": "tt28037154",
+    "tmdb": 1176869
+  },
+  "last_updated": "2026-12-16"
+}

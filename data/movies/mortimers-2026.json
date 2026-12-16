@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_mortimers_2026",
+  "title": "The Mortimers",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q135436742",
+    "imdb": "tt33023309",
+    "tmdb": 1318691
+  },
+  "last_updated": "2026-12-16"
+}
