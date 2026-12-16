@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_out_2026",
+  "title": "Out",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q113876252",
+    "imdb": "tt2950206",
+    "tmdb": 215910
+  },
+  "last_updated": "2026-12-16"
+}
