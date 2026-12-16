@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_jailer_3_2026",
+  "title": "Jailer 3",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q133255153",
+    "imdb": "tt33318732",
+    "tmdb": 1234139
+  },
+  "last_updated": "2026-12-16",
+  "release_date": "2026-10-15"
+}
