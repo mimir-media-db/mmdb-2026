@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_war_and_peace_part_ii_natasha_rostova_2026",
+  "title": "War and Peace, Part II: Natasha Rostova",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q125976370",
+    "imdb": "tt0061162",
+    "tmdb": 149465
+  },
+  "last_updated": "2026-12-26",
+  "runtime_minutes": 100
+}

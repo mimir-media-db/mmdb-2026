@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_passage_2026",
+  "title": "Passage",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q104897394",
+    "imdb": "tt0119864",
+    "tmdb": 258495
+  },
+  "last_updated": "2026-12-26",
+  "runtime_minutes": 102
+}

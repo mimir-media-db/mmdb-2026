@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_double_happiness_2026",
+  "title": "Double Happiness",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q137651375",
+    "imdb": "tt38067963",
+    "tmdb": 1536559
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "s_firefly_wedding",
+  "title": "Firefly Wedding",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q143075544"
+  },
+  "last_updated": "2026-12-26",
+  "end_year": null
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_armored_saurus",
+  "title": "Armored Saurus",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q97339345",
+    "imdb": "tt16245824",
+    "tmdb": 138618
+  },
+  "last_updated": "2026-12-26",
+  "end_year": null,
+  "total_seasons": 2,
+  "total_episodes": 41
+}

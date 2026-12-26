@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_retired_personnel_management",
+  "title": "Retired Personnel Management",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142307973",
+    "imdb": "tt52314574"
+  },
+  "last_updated": "2026-12-26",
+  "end_year": null
+}

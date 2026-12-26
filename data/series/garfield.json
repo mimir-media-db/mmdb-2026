@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "s_garfield",
+  "title": "Garfield",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q142210810",
+    "imdb": "tt40476444",
+    "tmdb": 255834
+  },
+  "last_updated": "2026-12-26",
+  "end_year": null
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_cold_war_1995_2026",
+  "title": "Cold War 1995",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q139667448",
+    "imdb": "tt35304202",
+    "tmdb": 1666662
+  },
+  "last_updated": "2026-12-26"
+}

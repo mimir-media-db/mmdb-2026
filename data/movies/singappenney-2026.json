@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_singappenney_2026",
+  "title": "Singappenney",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q124858122",
+    "imdb": "tt29959201",
+    "tmdb": 1256581
+  },
+  "last_updated": "2026-12-26"
+}

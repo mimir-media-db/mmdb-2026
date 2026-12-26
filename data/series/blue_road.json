@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_blue_road",
+  "title": "The Blue Road",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q137848943",
+    "imdb": "tt38336631",
+    "tmdb": 300523
+  },
+  "last_updated": "2026-12-26",
+  "end_year": null,
+  "total_seasons": 1,
+  "total_episodes": 8
+}

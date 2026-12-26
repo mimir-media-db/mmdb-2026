@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_beauty_and_the_beat_2026",
+  "title": "Beauty and the Beat",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q137360896",
+    "imdb": "tt39045344",
+    "tmdb": 1318642
+  },
+  "last_updated": "2026-12-26"
+}

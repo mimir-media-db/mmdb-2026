@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_naam_katra_isai_2026",
+  "title": "Naam Katra Isai",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q123561783",
+    "imdb": "tt30207801",
+    "tmdb": 1179499
+  },
+  "last_updated": "2026-12-26"
+}

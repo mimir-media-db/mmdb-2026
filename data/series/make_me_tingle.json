@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_make_me_tingle",
+  "title": "Make Me Tingle",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q138003814",
+    "imdb": "tt47661704",
+    "tmdb": 311648
+  },
+  "last_updated": "2026-12-26",
+  "end_year": null,
+  "total_episodes": 4
+}

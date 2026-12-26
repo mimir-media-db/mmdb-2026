@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_intern_2026",
+  "title": "The Intern",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q140888632",
+    "imdb": "tt43741215",
+    "tmdb": 607833
+  },
+  "last_updated": "2026-12-26",
+  "release_date": "2026-09-16"
+}

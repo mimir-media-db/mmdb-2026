@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_one_ordinary_day",
+  "title": "One Ordinary Day",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q105393718",
+    "imdb": "tt14170016",
+    "tmdb": 130789
+  },
+  "last_updated": "2026-12-26",
+  "end_year": null,
+  "total_episodes": 8
+}

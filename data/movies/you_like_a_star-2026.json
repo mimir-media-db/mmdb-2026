@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_you_like_a_star_2026",
+  "title": "You, Like a Star",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141736948",
+    "imdb": "tt43738759",
+    "tmdb": 1590933
+  },
+  "last_updated": "2026-12-26",
+  "release_date": "2026-10-09"
+}

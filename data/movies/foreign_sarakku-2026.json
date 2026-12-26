@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_foreign_sarakku_2026",
+  "title": "Foreign Sarakku",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q113456550",
+    "imdb": "tt21154882",
+    "tmdb": 993190
+  },
+  "last_updated": "2026-12-26"
+}

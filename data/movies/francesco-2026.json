@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_francesco_2026",
+  "title": "Francesco",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q104865433",
+    "imdb": "tt12356510",
+    "tmdb": 749446
+  },
+  "last_updated": "2026-12-26",
+  "runtime_minutes": 116
+}

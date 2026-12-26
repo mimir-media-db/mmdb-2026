@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_nadhi_2026",
+  "title": "Nadhi",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q113450312",
+    "imdb": "tt21338440",
+    "tmdb": 1002041
+  },
+  "last_updated": "2026-12-26"
+}

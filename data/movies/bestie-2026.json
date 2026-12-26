@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "id": "m_bestie_2026",
+  "title": "Bestie",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q113450055",
+    "imdb": "tt21296802",
+    "tmdb": 997476
+  },
+  "last_updated": "2026-12-26"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_de_grote_sinterklaasfilm_en_de_vliegende_pieten_2026",
+  "title": "De Grote Sinterklaasfilm en de vliegende Pieten",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q141196282",
+    "imdb": "tt44536216",
+    "tmdb": 1767643
+  },
+  "last_updated": "2026-12-26",
+  "release_date": "2026-10-01"
+}

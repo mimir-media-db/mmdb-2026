@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_war_and_peace_part_iv_pierre_bezukhov_2026",
+  "title": "War and Peace, Part IV: Pierre Bezukhov",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q125976398",
+    "imdb": "tt0062456",
+    "tmdb": 149468
+  },
+  "last_updated": "2026-12-26",
+  "runtime_minutes": 96
+}
