@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_vaiana_la_legende_du_bout_du_monde_2026",
+  "title": "Vaiana, la légende du bout du monde",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q118996994",
+    "imdb": "tt27419466",
+    "tmdb": 1108427
+  },
+  "last_updated": "2026-12-26",
+  "release_date": "2026-07-08",
+  "runtime_minutes": 115
+}
