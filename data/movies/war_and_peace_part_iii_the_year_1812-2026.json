@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_war_and_peace_part_iii_the_year_1812_2026",
+  "title": "War and Peace, Part III: The Year 1812",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q125976383",
+    "imdb": "tt0062455",
+    "tmdb": 149467
+  },
+  "last_updated": "2026-12-26",
+  "runtime_minutes": 84
+}
