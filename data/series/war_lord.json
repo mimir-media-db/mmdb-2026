@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "id": "s_war_lord",
+  "title": "The War Lord",
+  "start_year": 2026,
+  "external_ids": {
+    "wikidata": "Q19798709",
+    "imdb": "tt0609490"
+  },
+  "last_updated": "2026-12-26",
+  "end_year": null
+}
