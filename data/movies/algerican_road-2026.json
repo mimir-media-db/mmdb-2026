@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_algerican_road_2026",
+  "title": "Algerican Road",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142394660",
+    "imdb": "tt43459267",
+    "tmdb": 1607826
+  },
+  "last_updated": "2026-12-26",
+  "release_date": "2026-12-16",
+  "runtime_minutes": 108
+}
