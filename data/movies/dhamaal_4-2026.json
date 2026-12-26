@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_dhamaal_4_2026",
+  "title": "Dhamaal 4",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q135913838",
+    "imdb": "tt27548557",
+    "tmdb": 1303331
+  },
+  "last_updated": "2026-12-26",
+  "release_date": "2026-07-10"
+}
