@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_frampton_2026",
+  "title": "Frampton",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q139386598",
+    "imdb": "tt32199321"
+  },
+  "last_updated": "2026-12-26",
+  "release_date": "2026-01-01",
+  "runtime_minutes": 104
+}
