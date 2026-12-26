@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "m_jumanji_open_world_2026",
+  "title": "Jumanji: Open World",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q136766457",
+    "imdb": "tt26735127",
+    "tmdb": 1260649
+  },
+  "last_updated": "2026-12-26",
+  "release_date": "2026-12-23",
+  "runtime_minutes": 121
+}
