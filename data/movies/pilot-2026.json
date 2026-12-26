@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_pilot_2026",
+  "title": "Pilot",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q127406463",
+    "imdb": "tt2485988",
+    "tmdb": 180405
+  },
+  "last_updated": "2026-12-26",
+  "runtime_minutes": 90
+}
