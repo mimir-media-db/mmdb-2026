@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_shooter_2026",
+  "title": "The Shooter",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q142878006",
+    "imdb": "tt52995325",
+    "tmdb": 1862020
+  },
+  "last_updated": "2026-12-26",
+  "release_date": "2026-01-01"
+}

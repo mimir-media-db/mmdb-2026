@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "m_sanatorium_2026",
+  "title": "Sanatorium",
+  "year": 2026,
+  "type": "movie",
+  "external_ids": {
+    "wikidata": "Q135916390",
+    "imdb": "tt35820341",
+    "tmdb": 1415669
+  },
+  "last_updated": "2026-12-26",
+  "runtime_minutes": 90
+}
